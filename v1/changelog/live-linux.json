@@ -3,6 +3,31 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.1",
+      "date": "2026-12-10",
+      "title": "Pulido de la interfaz",
+      "entries": [
+        {
+          "category": "interfaz",
+          "text": "Botón principal nuevo, más fino: filetes dorados y rombos en las puntas."
+        },
+        {
+          "category": "interfaz",
+          "text": "Las opciones y las páginas del Códice largas se pueden recorrer con la rueda del mouse."
+        },
+        {
+          "category": "interfaz",
+          "text": "Tu luz te pregunta al cumplir una misión si vamos a entregarla o seguimos; con clic izquierdo sobre ella elegís qué hacemos."
+        },
+        {
+          "category": "contenido",
+          "text": "Murallas, portón y torres de Ullathorpe paradas con altura; puestos, carretas y casas con volumen."
+        }
+      ],
+      "download_bytes": 34406027,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.0",
       "date": "2026-12-10",
       "title": "Lanzamiento de Valdrath",
