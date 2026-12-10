@@ -1,0 +1,39 @@
+{
+  "product": "valdrath",
+  "channel": "live-linux",
+  "releases": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-10",
+      "title": "Lanzamiento de Valdrath",
+      "entries": [
+        {
+          "category": "nuevo",
+          "text": "Valdrath: mundo nuevo y continuo, sin traslados entre mapas."
+        },
+        {
+          "category": "nuevo",
+          "text": "Cuentas con doble factor: varios personajes por cuenta, de mujer o de hombre."
+        },
+        {
+          "category": "nuevo",
+          "text": "Ascua, la luz que te guía en las misiones y pelea a tu lado."
+        },
+        {
+          "category": "nuevo",
+          "text": "Castillos de clanes con bonus de experiencia semanal."
+        },
+        {
+          "category": "interfaz",
+          "text": "Interfaz nueva: el Códice reemplaza los menús viejos."
+        },
+        {
+          "category": "interfaz",
+          "text": "HUD normal, marco fino o pantalla completa (Opciones › Interfaz)."
+        }
+      ],
+      "download_bytes": 0,
+      "files_changed": 0
+    }
+  ]
+}
