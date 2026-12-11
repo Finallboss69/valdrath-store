@@ -1,8 +1,8 @@
 {
-  "file": "launcher/bin/windows-x86_64/1.0.0/TDN-Launcher.exe",
+  "file": "launcher/bin/windows-x86_64/1.0.1/TDN-Launcher.exe",
   "platform": "windows-x86_64",
   "product": "valdrath",
-  "sha256": "75306fdbbafbc99baab946c79a8a11738bfd6e4e4f3b564872430d0dd042bbfc",
-  "size": 11842560,
-  "version": "1.0.0"
+  "sha256": "8713408132cc8b063db2b50cde7523bd7701390b736b837b7ff1dc47447036c4",
+  "size": 16666624,
+  "version": "1.0.1"
 }

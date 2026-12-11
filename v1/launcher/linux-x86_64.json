@@ -1,8 +1,8 @@
 {
-  "file": "launcher/bin/linux-x86_64/1.0.0/tdn-launcher",
+  "file": "launcher/bin/linux-x86_64/1.0.1/tdn-launcher",
   "platform": "linux-x86_64",
   "product": "valdrath",
-  "sha256": "85519f3fff585d47f89d329d8bb84101c4d08be25735428d80368b0a1a44095f",
-  "size": 14260888,
-  "version": "1.0.0"
+  "sha256": "ce389dd7433439867d5691856b36328c83b7e0737f62b668ef830faf2c1db926",
+  "size": 14440488,
+  "version": "1.0.1"
 }
