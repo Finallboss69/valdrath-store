@@ -3,6 +3,27 @@
   "channel": "live",
   "releases": [
     {
+      "version": "1.0.3",
+      "date": "2026-12-11",
+      "title": "Arranca en PC viejas",
+      "entries": [
+        {
+          "category": "correccion",
+          "text": "En PC viejas sin placa de video (Intel HD integrada) el juego se cerraba al abrir con un error de memoria. Ahora, si el dibujo normal (DirectX 12/Vulkan) falla, prueba solo con OpenGL y, si tampoco, con el modo por software de Windows, y recuerda el que anduvo."
+        },
+        {
+          "category": "correccion",
+          "text": "Si ninguno funciona, un cartel explica qué actualizar en vez del error de memoria."
+        },
+        {
+          "category": "nuevo",
+          "text": "El juego deja un registro en logs/cliente.log (carpeta del juego) para poder diagnosticar problemas."
+        }
+      ],
+      "download_bytes": 32920943,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.2",
       "date": "2026-12-10",
       "title": "Mapa con Subsuelo, NPC en su lugar y meditaciones",
