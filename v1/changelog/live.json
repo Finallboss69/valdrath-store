@@ -3,6 +3,31 @@
   "channel": "live",
   "releases": [
     {
+      "version": "1.0.4",
+      "date": "2026-12-11",
+      "title": "Más PC compatibles y pantalla completa pareja",
+      "entries": [
+        {
+          "category": "correccion",
+          "text": "PC con video integrado Intel: si el driver se cae, el juego prueba solo DirectX 12, Vulkan, OpenGL y el modo por software de Windows, sin carteles de error en el medio, y se queda con el que anda. Si un modo dibuja y se cierra en el primer minuto, también pasa al siguiente."
+        },
+        {
+          "category": "correccion",
+          "text": "Con «Estirar» en pantalla completa el personaje ya no parece caminar más rápido a los costados: el mundo muestra más mapa a lo ancho y las casillas quedan cuadradas."
+        },
+        {
+          "category": "correccion",
+          "text": "El inventario ya no titila al usar o tocar pociones."
+        },
+        {
+          "category": "nuevo",
+          "text": "Si ningún modo de video funciona, el juego ofrece abrir la página de Intel que actualiza el driver."
+        }
+      ],
+      "download_bytes": 2193358852,
+      "files_changed": 22219
+    },
+    {
       "version": "1.0.3",
       "date": "2026-12-11",
       "title": "Arranca en PC viejas",
