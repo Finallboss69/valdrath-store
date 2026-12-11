@@ -3,6 +3,19 @@
   "channel": "live",
   "releases": [
     {
+      "version": "1.0.5",
+      "date": "2026-12-11",
+      "title": "Arranca en PC con video Intel",
+      "entries": [
+        {
+          "category": "correccion",
+          "text": "PC con video integrado Intel (HD 530 y similares): los modos de video de respaldo se cerraban por un límite de texturas demasiado chico. Ahora DirectX 12, OpenGL y el modo por software arrancan bien cuando Vulkan falla."
+        }
+      ],
+      "download_bytes": 1461051,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.4",
       "date": "2026-12-11",
       "title": "Más PC compatibles y pantalla completa pareja",
