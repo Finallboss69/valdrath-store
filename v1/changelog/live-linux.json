@@ -3,6 +3,43 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.2",
+      "date": "2026-12-10",
+      "title": "Mapa con Subsuelo, NPC en su lugar y meditaciones",
+      "entries": [
+        {
+          "category": "nuevo",
+          "text": "Mapa: pestaña Subsuelo para pasar de la superficie a lo que hay debajo, sobre el mismo lugar del continente."
+        },
+        {
+          "category": "interfaz",
+          "text": "El zoom del mapa va sólo con la rueda del mouse (el doble clic ya no acerca) y no se ven más las rayas de arriba."
+        },
+        {
+          "category": "interfaz",
+          "text": "La luz se maneja con clic derecho; el clic izquierdo ya no la abre."
+        },
+        {
+          "category": "interfaz",
+          "text": "Los NPC que sólo dan misiones abren directo sus misiones, sin un comercio vacío."
+        },
+        {
+          "category": "contenido",
+          "text": "Todos los NPC tienen cabeza; cada comerciante vende lo de su oficio y atiende en su lugar (tabernero en la taberna, pescadores en la orilla, mineros en la herrería)."
+        },
+        {
+          "category": "contenido",
+          "text": "La Antípoda: el cristal ahora es amatista oscura y pega con su ambiente."
+        },
+        {
+          "category": "correccion",
+          "text": "Las meditaciones con piezas chicas (runas, llamas) ya no se ven como cuadrados."
+        }
+      ],
+      "download_bytes": 37900934,
+      "files_changed": 45
+    },
+    {
       "version": "1.0.1",
       "date": "2026-12-10",
       "title": "Pulido de la interfaz",
