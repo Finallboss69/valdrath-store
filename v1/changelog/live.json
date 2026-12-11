@@ -3,6 +3,35 @@
   "channel": "live",
   "releases": [
     {
+      "version": "1.0.6",
+      "date": "2026-12-11",
+      "title": "Conexión en Windows, carga más rápida y juego más liviano",
+      "entries": [
+        {
+          "category": "correccion",
+          "text": "Windows: en algunas PC no se podía conectar al servidor («argumento no válido», error 10022). Arreglado."
+        },
+        {
+          "category": "correccion",
+          "text": "Las referencias a gráficos, sonidos y equipos que no existían quedaron corregidas (castillos, cascos, armas, túnicas)."
+        },
+        {
+          "category": "rendimiento",
+          "text": "El juego pesa mucho menos: se sacaron gráficos, sonidos e imágenes de interfaz que no se usaban, y los sonidos pasaron a OGG."
+        },
+        {
+          "category": "rendimiento",
+          "text": "Al entrar, una pantalla de carga espera a que el mundo esté listo en vez de mostrarlo a medio armar."
+        },
+        {
+          "category": "servidor",
+          "text": "El anticheat de Windows queda apagado durante la beta: era lo que más confundían los antivirus."
+        }
+      ],
+      "download_bytes": 47088570,
+      "files_changed": 17972
+    },
+    {
       "version": "1.0.5",
       "date": "2026-12-11",
       "title": "Arranca en PC con video Intel",
