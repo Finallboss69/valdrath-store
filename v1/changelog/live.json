@@ -3,6 +3,23 @@
   "channel": "live",
   "releases": [
     {
+      "version": "1.0.7",
+      "date": "2026-12-11",
+      "title": "Entrada instantánea y ping en vivo",
+      "entries": [
+        {
+          "category": "interfaz",
+          "text": "El indicador de ms se actualiza solo cada 2 segundos, como los FPS (ya no hace falta /ping)."
+        },
+        {
+          "category": "rendimiento",
+          "text": "Sin pantalla de carga al entrar: el mapa de cada personaje se precarga en la pantalla de personajes y se entra con el mundo ya dibujado."
+        }
+      ],
+      "download_bytes": 32791541,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.6",
       "date": "2026-12-11",
       "title": "Conexión en Windows, carga más rápida y juego más liviano",
