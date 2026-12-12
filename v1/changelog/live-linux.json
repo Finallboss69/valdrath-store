@@ -3,6 +3,31 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.8",
+      "date": "2026-12-11",
+      "title": "Apocalipsis nuevo, orilla viva y sin pantalla negra",
+      "entries": [
+        {
+          "category": "contenido",
+          "text": "Apocalipsis nuevo: una bola de fuego viva, hecha a partir de un efecto de Argentum Next."
+        },
+        {
+          "category": "interfaz",
+          "text": "Agua «Clásica con orilla» (nueva, de fábrica): el agua de siempre y, en la costa, la ola que sube por la arena, la deja mojada y se retira, con espuma. Se puede cambiar en Opciones → Video → Agua."
+        },
+        {
+          "category": "correccion",
+          "text": "La ventana del juego ya no queda en negro al abrirse (había que minimizarla o agrandarla)."
+        },
+        {
+          "category": "correccion",
+          "text": "Con «Estirar» y el zoom bien alejado, la parte derecha del mundo salía en rayas. Arreglado."
+        }
+      ],
+      "download_bytes": 35911772,
+      "files_changed": 7
+    },
+    {
       "version": "1.0.7",
       "date": "2026-12-11",
       "title": "Entrada instantánea y ping en vivo",
