@@ -3,6 +3,47 @@
   "channel": "live",
   "releases": [
     {
+      "version": "1.0.9",
+      "date": "2026-12-12",
+      "title": "Beta: nivel 25, misiones por nivel, retos y arenas",
+      "entries": [
+        {
+          "category": "contenido",
+          "text": "Arrancás en nivel 25 con 50.000 de oro y los hechizos de tu clase (Apocalipsis y Descarga eléctrica se compran en Banderbill)."
+        },
+        {
+          "category": "contenido",
+          "text": "Cuatro arenas nuevas, cada una con su temática, para los retos."
+        },
+        {
+          "category": "contenido",
+          "text": "La luz se presenta la primera vez que entrás y te propone sólo las misiones que te sirven por tu nivel."
+        },
+        {
+          "category": "balance",
+          "text": "Del 25 al 47 en unos dos días y medio de juego. Apocalipsis y Descarga más baratos."
+        },
+        {
+          "category": "correccion",
+          "text": "Retos: arreglados repetir un reto sin permiso, cobrar doble, perder el inventario por abandonar y la apuesta al apagarse el servidor. Nuevo /SALIRRETO."
+        },
+        {
+          "category": "correccion",
+          "text": "Party: el líder ya no echa a gente de otras parties; si se va, el mando pasa al siguiente; la experiencia se comparte hasta 10 niveles de diferencia."
+        },
+        {
+          "category": "correccion",
+          "text": "Clic sobre todo el cuerpo visible de bichos y personajes; en 3D el clic ya no cae corrido."
+        },
+        {
+          "category": "correccion",
+          "text": "NPC de misión sin misión ya no abren un comercio vacío; Rufino y Clementina vuelven a aparecer."
+        }
+      ],
+      "download_bytes": 36970966,
+      "files_changed": 41
+    },
+    {
       "version": "1.0.8",
       "date": "2026-12-11",
       "title": "Apocalipsis nuevo, orilla viva y sin pantalla negra",
