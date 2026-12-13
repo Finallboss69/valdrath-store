@@ -3,6 +3,19 @@
   "channel": "live",
   "releases": [
     {
+      "version": "1.0.12",
+      "date": "2026-12-13",
+      "title": "Solución definitiva a la pantalla negra en Windows y Linux",
+      "entries": [
+        {
+          "category": "correccion",
+          "text": "Solución definitiva a la pantalla negra al iniciar en Windows y Linux: presentación directa del lienzo por shader propio (`presentacion.wesl`) sin depender de `SpriteMeshPlugin`, y paso diferido a pantalla completa tras inicializar el swapchain de la ventana."
+        }
+      ],
+      "download_bytes": 35511511,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.11",
       "date": "2026-12-13",
       "title": "Mundo Vivo persistente y corrección de pantalla inicial",
