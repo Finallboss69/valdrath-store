@@ -3,6 +3,27 @@
   "channel": "live",
   "releases": [
     {
+      "version": "1.0.11",
+      "date": "2026-12-13",
+      "title": "Mundo Vivo persistente y corrección de pantalla inicial",
+      "entries": [
+        {
+          "category": "nuevo",
+          "text": "**Mundo Vivo**: roturas procedurales de suelo, grietas conectables, cráteres de hechizos (con brasas volcánicas), cicatrices de combate, sangre y flechas clavadas que responden a los 12 terrenos de Valdrath y quedan guardadas de forma persistente."
+        },
+        {
+          "category": "correccion",
+          "text": "Corregida la pantalla negra inicial al abrir el cliente en modo ventana sin maximizar."
+        },
+        {
+          "category": "correccion",
+          "text": "El efecto del laúd (animación y notas musicales) ahora solo se activa al lanzar magia y no al atacar con Ctrl, sin círculos en el suelo."
+        }
+      ],
+      "download_bytes": 36380101,
+      "files_changed": 4
+    },
+    {
       "version": "1.0.10",
       "date": "2026-12-13",
       "title": "Animaciones de combate y oficios, ítems chicos y pruebas nivel 47",
