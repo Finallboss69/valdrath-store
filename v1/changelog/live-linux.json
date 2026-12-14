@@ -3,6 +3,47 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.16",
+      "date": "2026-12-14",
+      "title": "Mundo Vivo, 10 animaciones sincronizadas por acción y murallas destructibles con reparación",
+      "entries": [
+        {
+          "category": "nuevo",
+          "text": "Progresión lenta y continua de marcas en el suelo (Mundo Vivo): se requieren más de 100 hechizos en un mismo sector para abrir un cráter profundo, comenzando con grietas sutiles que se unen orgánicamente entre baldosas vecinas sin bordes cuadrados."
+        },
+        {
+          "category": "nuevo",
+          "text": "10 animaciones distintas con rotación aleatoria sin repetición inmediata para pegar, lanzar hechizos, bardo, rechazar con escudo, recibir golpe, agarrar, tirar, pescar, pescar con red, minar, minar oro, talar, herrería, carpintería y reparar, sincronizadas desde el servidor para que todos los jugadores en el área vean exactamente la misma animación."
+        },
+        {
+          "category": "nuevo",
+          "text": "Reemplazados todos los anillos geométricos planos en efectos de combate, magia y oficios por destellos, chispas direccionales y virutas pixel-art."
+        },
+        {
+          "category": "contenido",
+          "text": "Murallas y puertas de los 4 castillos (Vaerholm, Kar-Ignis, Qasr Sarhal y Hollinmar) destructibles en 3 estados visuales reales: íntegro, dañado al 50% y brecha abierta."
+        },
+        {
+          "category": "contenido",
+          "text": "Nuevos objetos obtenibles en el mundo, oficios y mercaderes: Piedra de Cantera (minería), Mortero de Albañil (repara el suelo), Kit de Reparación de Murallas (reconstruye murallas de castillo del clan) y Maza de Albañil."
+        },
+        {
+          "category": "interfaz",
+          "text": "Guía actualizada en el Códice (`Ctrl+K`) con la mecánica de asedio, etapas de daño de castillos y sistema de reparación, junto con las recetas de albañilería en Carpintería y Herrería."
+        },
+        {
+          "category": "correccion",
+          "text": "Eliminadas las animaciones falsas del cliente cuando el servidor rechaza una acción (sin energía suficiente o sin árbol, veta o agua en la baldosa)."
+        },
+        {
+          "category": "correccion",
+          "text": "Corregido el límite de paquetes pre-login en la Forja de personaje para evitar desconexiones al pulsar \"Aleatorio\" rápidamente."
+        }
+      ],
+      "download_bytes": 39483856,
+      "files_changed": 10
+    },
+    {
       "version": "1.0.15",
       "date": "2026-12-14",
       "title": "Corrección definitiva de pantalla negra al iniciar (Linux, Windows y Web)",
