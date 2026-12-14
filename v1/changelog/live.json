@@ -3,6 +3,23 @@
   "channel": "live",
   "releases": [
     {
+      "version": "1.0.15",
+      "date": "2026-12-14",
+      "title": "Corrección definitiva de pantalla negra al iniciar (Linux, Windows y Web)",
+      "entries": [
+        {
+          "category": "correccion",
+          "text": "Corregida la pantalla negra al iniciar en Linux, Windows y cliente web: Bevy 0.20 descartaba permanentemente la especialización de mallas 2D (`SpriteLienzo` y otras `Mesh2d`) cuando la subida de texturas agotaba el presupuesto de bytes del primer cuadro y difería la malla al siguiente; ahora se reencolan automáticamente hasta completar su carga."
+        },
+        {
+          "category": "correccion",
+          "text": "Corregido el respaldo de presentación inicial (`asegurar_presentacion`) para emitir efectivamente el evento de modificación del material en Bevy 0.20 y liberada la imagen inicial no usada del lienzo en las cámaras apagadas del mundo durante el menú."
+        }
+      ],
+      "download_bytes": 35524280,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.14",
       "date": "2026-12-14",
       "title": "Animaciones de herramientas de oficio, repeticiones fluidas y talleres sin parpadeos",
