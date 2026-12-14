@@ -3,6 +3,31 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.14",
+      "date": "2026-12-14",
+      "title": "Animaciones de herramientas de oficio, repeticiones fluidas y talleres sin parpadeos",
+      "entries": [
+        {
+          "category": "correccion",
+          "text": "Las herramientas de trabajo (piquete de minero, piquete de oro, caña de pescar, hacha de leñador, serrucho, martillo de herrero, versiones Newbie y tijeras de sastre) ahora mantienen su animación visible al golpear en lugar de desaparecer."
+        },
+        {
+          "category": "correccion",
+          "text": "Movimiento fluido y continuo en las repeticiones de retos, igual que en el juego real (misma interpolación de pasos, velocidad y animación de piernas sin pausas entre baldosas)."
+        },
+        {
+          "category": "correccion",
+          "text": "Botones del visor de retos en vivo y repeticiones con íconos visibles y descripciones al pasar el cursor (reproducir/pausar, reiniciar, cambiar jugador, minimizar, pantalla completa, velocidades y saltos de ronda)."
+        },
+        {
+          "category": "correccion",
+          "text": "Eliminado el parpadeo de las prendas de la lista izquierda en los talleres de Sastrería y Forja de Armaduras al generar diseños al azar o cambiar colores, cortes y estampas."
+        }
+      ],
+      "download_bytes": 37502721,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.13",
       "date": "2026-12-13",
       "title": "Retos en vivo y repeticiones, animaciones de terceros, Panel GM Balance y servidor nuevo",
