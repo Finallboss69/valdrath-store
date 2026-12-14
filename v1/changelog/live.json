@@ -3,6 +3,51 @@
   "channel": "live",
   "releases": [
     {
+      "version": "1.0.13",
+      "date": "2026-12-13",
+      "title": "Retos en vivo y repeticiones, animaciones de terceros, Panel GM Balance y servidor nuevo",
+      "entries": [
+        {
+          "category": "nuevo",
+          "text": "Visor de retos en vivo (PiP y pantalla completa) con daños flotantes, chat y palabras mágicas, ataques, meditación, cuenta regresiva, fin de ronda, placas de vida/maná y cambio de foco de cámara."
+        },
+        {
+          "category": "nuevo",
+          "text": "Reproductor de repeticiones de retos dentro del cliente («Ver repetición» en el detalle del reto) con pausa, velocidades 0.5×–4×, salto por ronda y barra de tiempo interactiva."
+        },
+        {
+          "category": "nuevo",
+          "text": "Panel GM: nueva sección Balance en caliente con simulador de daño, planilla de clases, intervalos con línea de combo, curva de experiencia, razas e historial con deshacer, además de búsqueda rápida de los 115 comandos GM con Ctrl+K."
+        },
+        {
+          "category": "correccion",
+          "text": "Corregido el cierre inesperado del cliente al abrir «Mirar» en un reto en vivo."
+        },
+        {
+          "category": "correccion",
+          "text": "El panel de reto (tanto grande como minimizado) ahora se puede arrastrar y reubicar libremente por la pantalla."
+        },
+        {
+          "category": "correccion",
+          "text": "Corregidas las animaciones visibles de otros jugadores (levantar, tirar ítems/oro, oficios, combate, hechizos y escudo)."
+        },
+        {
+          "category": "correccion",
+          "text": "Corregida la desaparición de ítems en el suelo al teletransportarse con Shift+clic del GM."
+        },
+        {
+          "category": "correccion",
+          "text": "Actualizado el índice de objetos del cliente con «Tijeras de Sastre» ([2382]) para el buscador de /panelgm."
+        },
+        {
+          "category": "correccion",
+          "text": "Migración automática de la dirección del servidor para apuntar siempre al nuevo VPS (juego.valdrath.online:7666)."
+        }
+      ],
+      "download_bytes": 35997550,
+      "files_changed": 3
+    },
+    {
       "version": "1.0.12",
       "date": "2026-12-13",
       "title": "Solución definitiva a la pantalla negra en Windows y Linux",
