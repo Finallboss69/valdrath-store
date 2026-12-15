@@ -3,6 +3,51 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.17",
+      "date": "2026-12-14",
+      "title": "Tipografía metálica Forja, tiro lejano con drag, mapa Tab en vivo, auto-caminata Bloq Num y mejoras de oficios y HUD",
+      "entries": [
+        {
+          "category": "nuevo",
+          "text": "Tipografía metálica biselada **Forja Valdrath** en alta definición para nombres y clanes sobre el mundo, con estilos oficiales por facción, consejo y rango (`Ciudadano`, `Criminal`, `Armada Real`, `Legión Oscura`, `Consejo de Banderbill`, `Concilio de las Sombras`, `Consejero`, `SemiDios` con órbita arcana 3D y estilos especiales). Configurable en **Opciones › Video**."
+        },
+        {
+          "category": "nuevo",
+          "text": "Al arrastrar y soltar un ítem del inventario al suelo, a otro jugador o a un NPC (`Drag & Drop`), el personaje gira hacia el destino, ejecuta la animación de lanzamiento a distancia y el objeto sale volando en parábola con sombra y rebote hasta caer en su baldosa."
+        },
+        {
+          "category": "nuevo",
+          "text": "Auto-caminata y navegación continua con **Bloq Num** y el teclado numérico (`8 / 6 / 2 / 4` para doblar, `5` o flechas para frenar), manteniendo el avance aunque la ventana esté minimizada o sin foco."
+        },
+        {
+          "category": "nuevo",
+          "text": "Mapa del mundo con **Tab** en vivo: permite seguir caminando o navegando mientras está abierto y muestra tu rectángulo real de visión (`17×13`), rumbo animado, compañeros de **Grupo**, compañeros de **Clan** conectados en cualquier mapa, **NPCs y criaturas en tu vista** y filtros tácticos interactivos."
+        },
+        {
+          "category": "interfaz",
+          "text": "Nombre del mapa reubicado debajo del minimapa con ajuste automático de escala para nombres largos sin recortes, y coordenadas finas (`MAPA · X, Y`) limpias abajo a la derecha del mundo sin recuadro."
+        },
+        {
+          "category": "correccion",
+          "text": "Corregido el flujo de salida intencional (`/salir` y desconexión voluntaria) para que vuelva limpiamente al menú sin mostrar el cartel de caída ni activar la reconexión automática."
+        },
+        {
+          "category": "correccion",
+          "text": "Eliminado el destello y artefacto de encogimiento del lienzo al hacer doble clic en la barca para empezar o dejar de navegar."
+        },
+        {
+          "category": "correccion",
+          "text": "Al talar árboles, las astillas toman el color real de la madera del tronco y las hojas nacen desde la copa superior con el color real del follaje (sin hojas verdes en árboles secos o muertos)."
+        },
+        {
+          "category": "correccion",
+          "text": "Mejorado el ciclo de pesca para lanzar la caña una sola vez, mantenerla en espera con picadas suaves en la boya hasta capturar un pez y generar ondas de agua orgánicas acordes al shader del mar."
+        }
+      ],
+      "download_bytes": 38002941,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.16",
       "date": "2026-12-14",
       "title": "Mundo Vivo, 10 animaciones sincronizadas por acción y murallas destructibles con reparación",
