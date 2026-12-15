@@ -3,6 +3,35 @@
   "channel": "live",
   "releases": [
     {
+      "version": "1.0.20",
+      "date": "2026-12-15",
+      "title": "Selector compacto al tirar ítems, audio de comidas, sincronización multijugador y pulido de comerciantes y panel GM",
+      "entries": [
+        {
+          "category": "interfaz",
+          "text": "Nuevo selector de cantidad ultracompacto ubicado justo debajo del personaje en el mundo al tirar ítems u oro (`T` o arrastrar con `Shift`), sin velo oscuro ni cartel de confirmación `«¿Estás seguro?»`."
+        },
+        {
+          "category": "interfaz",
+          "text": "Pulido completo de las cajas de comerciantes (`Madame Lorena`, herreros y tiendas), bóveda, taller, buscador y paneles de contexto para que los nombres largos con restricciones de raza/género como `(H/E/EO-H/M)` se muestren ordenados sin desbordar las celdas."
+        },
+        {
+          "category": "interfaz",
+          "text": "Reparado el layout vertical de todas las tarjetas del panel de Game Master (`Mundo`, `Mapa actual`, `Servidor`, `Usuarios`, `Mensajes`, `Sanciones` y `Registros`) dentro del Códice."
+        },
+        {
+          "category": "correccion",
+          "text": "Reparada la reproducción de sonidos al consumir alimentos (`MORFAR_MANZANA` y `SOUND_COMIDA`), incluyendo soporte para administradores en modo invisible."
+        },
+        {
+          "category": "correccion",
+          "text": "Sincronización determinista de animaciones de combate (armas y herramientas de oficio), pesca/trabajo (`PARAR_TRABAJO` al cortar macro, girar o cambiar de equipo) e interacciones con objetos en el piso para que todos los jugadores del área vean exactamente la misma acción al mismo tiempo, eliminando además el golpe falso al cruzar bordes de mapa."
+        }
+      ],
+      "download_bytes": 34477672,
+      "files_changed": 5
+    },
+    {
       "version": "1.0.16",
       "date": "2026-12-14",
       "title": "Mundo Vivo, 10 animaciones sincronizadas por acción y murallas destructibles con reparación",
