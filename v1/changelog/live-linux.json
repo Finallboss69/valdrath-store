@@ -3,6 +3,23 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.18",
+      "date": "2026-12-14",
+      "title": "Ajuste de escala, espaciado y nitidez en la tipografía Forja de nombres",
+      "entries": [
+        {
+          "category": "correccion",
+          "text": "Ajustado el tamaño, interlineado y separación vertical bajo el personaje de los nombres y clanes con tipografía **Forja Valdrath** para igualar 1:1 la proporción compacta de la letra clásica/normal y su distancia respecto de las botas y las barras de vida/maná."
+        },
+        {
+          "category": "interfaz",
+          "text": "Añadida cadena mipmap trilineal prefiltrada y contorno oscuro fino en el atlas de glifos Forja para conservar máxima nitidez y lectura sobre nieve, arena y pasto a cualquier nivel de zoom."
+        }
+      ],
+      "download_bytes": 37833083,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.17",
       "date": "2026-12-14",
       "title": "Tipografía metálica Forja, tiro lejano con drag, mapa Tab en vivo, auto-caminata Bloq Num y mejoras de oficios y HUD",
