@@ -3,6 +3,31 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.19",
+      "date": "2026-12-14",
+      "title": "Restauración de gráficos de NPCs de ciudades/misiones y eliminación de tirones de carga",
+      "entries": [
+        {
+          "category": "correccion",
+          "text": "Restaurados en `personajes.ind` los 86 cuerpos `508..593` (guardias de Ullathorpe y Banderbill, Viejo Sauce del Lago de los Sauces, herreros, armeros, sacerdotes, banqueros, personajes de misión y criaturas como Oso Glacial y Escorpión de Ébano) que habían quedado vacíos tras mover el cuerpo del cardumen de peces."
+        },
+        {
+          "category": "rendimiento",
+          "text": "Presupuesto gradual por cuadro (~20 MiB/cuadro en juego vivo) al subir atlas `2048×2048` decodificados a la GPU y ampliación de la caché LRU de escritorio a 896 MiB para evitar tirones periódicos al caminar o cruzar mapas continuos."
+        },
+        {
+          "category": "rendimiento",
+          "text": "Regenerada la tabla `_tamanos.bin` para los 1.652 gráficos del cliente (con soporte de enlaces simbólicos) eliminando lecturas de cabeceras PNG en disco al vuelo, y precarga escalonada de FX en segundo plano sin competir con las texturas del mapa."
+        },
+        {
+          "category": "rendimiento",
+          "text": "Vía rápida para teletransportes dentro del mismo mapa sin recargar baldosas, máscaras de agua ni efectos de editor, y optimización de la caché de sprites rotados de combate y oficios."
+        }
+      ],
+      "download_bytes": 38183171,
+      "files_changed": 5
+    },
+    {
       "version": "1.0.18",
       "date": "2026-12-14",
       "title": "Ajuste de escala, espaciado y nitidez en la tipografía Forja de nombres",
