@@ -3,6 +3,35 @@
   "channel": "live",
   "releases": [
     {
+      "version": "1.0.25",
+      "date": "2026-12-16",
+      "title": "Tu luz guía ahora te conoce: consejos, pedidos y reacciones",
+      "entries": [
+        {
+          "category": "nuevo",
+          "text": "La luz te aconseja según tu clase y tu nivel: dónde entrenar, qué dungeon te conviene y por dónde se entra, qué te falta de la misión y qué hechizo te conviene comprar (quién lo vende y cuánto sale)."
+        },
+        {
+          "category": "nuevo",
+          "text": "Podés pedirle cosas: clic derecho sobre la luz › «Pedidos», o escribiendo `/LUZ llevame a veril`, `/LUZ banco de nix`, `/LUZ sacerdote`, `/LUZ buscá a bertoldo`, `/LUZ retos`, `/LUZ consejo`. Te guía mapa por mapa hasta ciudades, bancos, comercios, muelles, dungeons, zonas de entrenamiento, yacimientos y las salas de retos rápidos. `/LUZ ayuda` muestra todo."
+        },
+        {
+          "category": "nuevo",
+          "text": "La luz reacciona a lo que pasa: poca vida, un jugador hostil cerca, una zona peligrosa para tu nivel, botín valioso, subida de nivel, hambre y sed, invasiones y eventos. Avisa con medida y nunca le hace nada a otros jugadores."
+        },
+        {
+          "category": "interfaz",
+          "text": "Personalizá tu luz desde «Mi luz»: ponele nombre, elegí la forma (Fatuo, Estrella, Prisma, Anillo o Llama), el color y cuánto habla (Nada, Poco, Normal o Mucho)."
+        },
+        {
+          "category": "contenido",
+          "text": "La luz conoce el mundo nuevo: las 18 plantas nuevas de Veril, Marabel, Speculum y Magma y las entradas rehechas."
+        }
+      ],
+      "download_bytes": 35539430,
+      "files_changed": 3
+    },
+    {
       "version": "1.0.24",
       "date": "2026-12-16",
       "title": "Vista 3D: animaciones de golpe, conjuro y oficios, e ítems del piso a su tamaño",
