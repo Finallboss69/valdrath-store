@@ -3,6 +3,47 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.22",
+      "date": "2026-12-16",
+      "title": "Mundo renovado: 18 plantas nuevas de dungeon, ciudades y entradas rehechas",
+      "entries": [
+        {
+          "category": "contenido",
+          "text": "72 mapas nuevos: 18 plantas de dungeon entre el exterior y las mazmorras de siempre (Veril, Marabel, Speculum y Magma), con sus criaturas."
+        },
+        {
+          "category": "contenido",
+          "text": "Entradas de dungeon rehechas y casas nuevas en Ullathorpe, Banderbill y Nix; edificios, árboles y adornos renovados en toda la superficie."
+        },
+        {
+          "category": "contenido",
+          "text": "Minimapas y mapa del mundo regenerados con el mundo nuevo."
+        },
+        {
+          "category": "interfaz",
+          "text": "«HUD grande» (Ajustes › Interfaz › HUD) vuelve a ser el HUD completo: el mundo a pantalla entera con el inventario, los hechizos, las barras y la botonera encima. Si ya lo tenías elegido, al entrar se aplica solo el correcto."
+        },
+        {
+          "category": "correccion",
+          "text": "Al tirar ítems u oro, el selector de cantidad ya muestra entero el número que escribís (desde 100 dejaba de verse)."
+        },
+        {
+          "category": "rendimiento",
+          "text": "Los gráficos del mundo van comprimidos sin pérdida (misma calidad, menos descarga y menos disco)."
+        },
+        {
+          "category": "rendimiento",
+          "text": "PCs con 4 a 6 GB de RAM: el juego usa menos memoria y hay menos tirones al cambiar de mapa."
+        },
+        {
+          "category": "rendimiento",
+          "text": "El límite de FPS es más parejo."
+        }
+      ],
+      "download_bytes": 2242695307,
+      "files_changed": 10961
+    },
+    {
       "version": "1.0.21",
       "date": "2026-12-15",
       "title": "El HUD grande vuelve a ser el completo",
