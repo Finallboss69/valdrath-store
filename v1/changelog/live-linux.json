@@ -3,6 +3,23 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.21",
+      "date": "2026-12-15",
+      "title": "El HUD grande vuelve a ser el completo",
+      "entries": [
+        {
+          "category": "interfaz",
+          "text": "Ajustes › Interfaz › HUD: «HUD grande» vuelve a ser el HUD completo (el mundo a pantalla entera con el inventario, los hechizos, las barras y la botonera encima). Hasta ahora mostraba por error el heráldico con marco y retrato."
+        },
+        {
+          "category": "interfaz",
+          "text": "Si ya tenías elegido «HUD grande», al entrar se aplica solo el correcto."
+        }
+      ],
+      "download_bytes": 56804486,
+      "files_changed": 426
+    },
+    {
       "version": "1.0.20",
       "date": "2026-12-15",
       "title": "Selector compacto al tirar ítems, audio de comidas, sincronización multijugador y pulido de comerciantes y panel GM",
