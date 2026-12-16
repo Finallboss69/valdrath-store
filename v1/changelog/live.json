@@ -3,6 +3,23 @@
   "channel": "live",
   "releases": [
     {
+      "version": "1.0.24",
+      "date": "2026-12-16",
+      "title": "Vista 3D: animaciones de golpe, conjuro y oficios, e ítems del piso a su tamaño",
+      "entries": [
+        {
+          "category": "correccion",
+          "text": "En la vista 3D (F7) ahora se ven las animaciones de golpear, conjurar, trabajar (talar, minar, pescar, serruchar, forjar) y de agarrar y tirar ítems, en tercera y en primera persona."
+        },
+        {
+          "category": "correccion",
+          "text": "Los ítems del piso se ven en 3D con el mismo tamaño que en la vista clásica."
+        }
+      ],
+      "download_bytes": 35129993,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.23",
       "date": "2026-12-16",
       "title": "Arreglo: el juego ya no se cierra al entrar a la vista 3D (F7)",
