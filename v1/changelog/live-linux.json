@@ -3,6 +3,31 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.23",
+      "date": "2026-12-16",
+      "title": "Arreglo: el juego ya no se cierra al entrar a la vista 3D (F7)",
+      "entries": [
+        {
+          "category": "correccion",
+          "text": "Con ciertas medidas de ventana, apretar F7 (vista 3D) cerraba el juego. Arreglado en Windows y Linux."
+        },
+        {
+          "category": "nuevo",
+          "text": "Los retos se juegan en arenas propias elegidas al azar: ya no hay que esperar a que se libere una."
+        },
+        {
+          "category": "nuevo",
+          "text": "Retos rápidos en Ullathorpe: parate en los círculos de la plaza (1 vs 1, 2 vs 2 o 3 vs 3) y cuando se llena la sala empieza solo."
+        },
+        {
+          "category": "rendimiento",
+          "text": "El juego usa menos memoria al cargar los gráficos."
+        }
+      ],
+      "download_bytes": 37200829,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.22",
       "date": "2026-12-16",
       "title": "Mundo renovado: 18 plantas nuevas de dungeon, ciudades y entradas rehechas",
