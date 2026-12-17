@@ -3,6 +3,19 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.30",
+      "date": "2026-12-17",
+      "title": "Arreglo del piso de la plaza de Ullathorpe",
+      "entries": [
+        {
+          "category": "correccion",
+          "text": "Plaza de Ullathorpe: el piso nuevo entre las casas y la fuente se veía negro; ya se ve el empedrado y el pasto."
+        }
+      ],
+      "download_bytes": 19128,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.29",
       "date": "2026-12-17",
       "title": "Salas de retos nuevas, Apocalipsis y casas transitables",
