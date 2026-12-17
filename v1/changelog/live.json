@@ -3,6 +3,19 @@
   "channel": "live",
   "releases": [
     {
+      "version": "1.0.26",
+      "date": "2026-12-16",
+      "title": "Retos rápidos: los círculos de espera ahora se ven",
+      "entries": [
+        {
+          "category": "correccion",
+          "text": "Las salas de espera de los retos rápidos en Ullathorpe ya se ven: un círculo de runas por lugar (dorado un equipo, azul el otro) y el cartel «1 vs 1», «2 vs 2» y «3 vs 3» sobre cada sala. Se ven también en la vista 3D."
+        }
+      ],
+      "download_bytes": 35454739,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.25",
       "date": "2026-12-16",
       "title": "Tu luz guía ahora te conoce: consejos, pedidos y reacciones",
