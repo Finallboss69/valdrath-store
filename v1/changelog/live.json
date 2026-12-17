@@ -3,6 +3,19 @@
   "channel": "live",
   "releases": [
     {
+      "version": "1.0.31",
+      "date": "2026-12-17",
+      "title": "Salas de retos con humo de portal",
+      "entries": [
+        {
+          "category": "interfaz",
+          "text": "Salas de retos rápidos: cada lugar es ahora un portal de humo, verde si está libre y rojo (Portal de sangre) si hay alguien parado. Lo ven todos."
+        }
+      ],
+      "download_bytes": 35583917,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.30",
       "date": "2026-12-17",
       "title": "Arreglo del piso de la plaza de Ullathorpe",
