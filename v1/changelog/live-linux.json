@@ -3,6 +3,43 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.27",
+      "date": "2026-12-17",
+      "title": "Interfaz más prolija: popups, tirar objetos y mapa grande",
+      "entries": [
+        {
+          "category": "interfaz",
+          "text": "Popups de la botonera (Grupo, Mapa, Stats, Clan, Config): sin botones repetidos; el pie dice a qué página lleva. «Modo combate» ya no se ve encima del popup."
+        },
+        {
+          "category": "interfaz",
+          "text": "Tirar objetos: formulario chico debajo del personaje. «Todo» tira todo de una; «Tirar» tira la cantidad que escribiste (Enter también)."
+        },
+        {
+          "category": "interfaz",
+          "text": "Panel «Mi luz» mucho más chico."
+        },
+        {
+          "category": "interfaz",
+          "text": "Inventario: dejando el mouse quieto 2 segundos sobre un objeto (sin hacer clic) aparece una ficha mínima con el nombre y el golpe o la defensa."
+        },
+        {
+          "category": "interfaz",
+          "text": "Mapa grande (Tab): sin el rectángulo amarillo, sin el anillo y el rombo debajo de tu personaje y sin las marcas amarillas de NPC."
+        },
+        {
+          "category": "correccion",
+          "text": "Invisible: al pegar o trabajar ya no aparece el laúd, el hacha ni ninguna herramienta o efecto de la acción."
+        },
+        {
+          "category": "correccion",
+          "text": "Ya no se pueden tirar objetos del otro lado del límite del mapa (quedaban a la vista desde el mapa vecino pero no se podían agarrar)."
+        }
+      ],
+      "download_bytes": 37337969,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.26",
       "date": "2026-12-16",
       "title": "Retos rápidos: los círculos de espera ahora se ven",
