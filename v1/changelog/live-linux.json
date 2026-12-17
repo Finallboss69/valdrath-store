@@ -3,6 +3,31 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.28",
+      "date": "2026-12-17",
+      "title": "Minimapas sin marcas y mapa del Códice prolijo",
+      "entries": [
+        {
+          "category": "interfaz",
+          "text": "Minimapa, mapa grande y Códice: sin los cuadraditos de colores en las salidas y bocas de dungeon (también en el mapa del popup)."
+        },
+        {
+          "category": "interfaz",
+          "text": "Mapa del Códice y mapa grande: sin el marco negro en el borde del mundo."
+        },
+        {
+          "category": "correccion",
+          "text": "«Modo combate» ya no se escribe encima de los popups de la botonera."
+        },
+        {
+          "category": "correccion",
+          "text": "El servidor ya no deja tirar objetos del otro lado del límite del mapa."
+        }
+      ],
+      "download_bytes": 146201389,
+      "files_changed": 1289
+    },
+    {
       "version": "1.0.27",
       "date": "2026-12-17",
       "title": "Interfaz más prolija: popups, tirar objetos y mapa grande",
