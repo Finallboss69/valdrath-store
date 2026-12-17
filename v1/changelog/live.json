@@ -3,6 +3,43 @@
   "channel": "live",
   "releases": [
     {
+      "version": "1.0.29",
+      "date": "2026-12-17",
+      "title": "Salas de retos nuevas, Apocalipsis y casas transitables",
+      "entries": [
+        {
+          "category": "nuevo",
+          "text": "Salas de retos rápidos: sello nuevo en cada lugar, verde si está libre y rojo si hay alguien (lo ven todos). Parado en un lugar aparece un cartelito debajo del chat: «Esperando rival», «Esperando pareja (1/2) · Rivales 0/2», etc."
+        },
+        {
+          "category": "nuevo",
+          "text": "Apocalipsis: nuevo efecto de calavera de fuego al impactar."
+        },
+        {
+          "category": "interfaz",
+          "text": "Invisible: vos te ves equipado (laúd, herramientas); los demás no te ven las herramientas."
+        },
+        {
+          "category": "interfaz",
+          "text": "GM: Shift + clic sobre la parte de un mapa vecino lleva directo a ese mapa."
+        },
+        {
+          "category": "correccion",
+          "text": "Fuentes, faroles, antorchas y demás animaciones grandes vuelven a dibujarse en su lugar (estaban corridas)."
+        },
+        {
+          "category": "correccion",
+          "text": "Ullathorpe, Banderbill, Nix y otras ciudades: se puede entrar a las casas por la puerta y el dintel ya no tapa al personaje; se sacaron bloqueos invisibles sueltos y el pasto cortado a pico de la plaza de Ullathorpe."
+        },
+        {
+          "category": "correccion",
+          "text": "Los Leviatanes y demás criaturas de agua ya no aparecen en tierra."
+        }
+      ],
+      "download_bytes": 146361252,
+      "files_changed": 1346
+    },
+    {
       "version": "1.0.26",
       "date": "2026-12-16",
       "title": "Retos rápidos: los círculos de espera ahora se ven",
