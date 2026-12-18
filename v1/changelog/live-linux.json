@@ -3,6 +3,27 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.32",
+      "date": "2026-12-17",
+      "title": "Agua de muelles y barcos, meditaciones sin círculos",
+      "entries": [
+        {
+          "category": "interfaz",
+          "text": "Meditaciones y auras: ya no dibujan círculos ni sigilos en el piso, sólo la animación."
+        },
+        {
+          "category": "correccion",
+          "text": "Agua contra los muelles: sin los dientes blancos ni los parches claros en los bordes; ahora sólo una línea de espuma suave que sigue la madera."
+        },
+        {
+          "category": "nuevo",
+          "text": "Barcos amarrados: el agua alrededor del casco tiene espuma y ondas que se mueven."
+        }
+      ],
+      "download_bytes": 38117701,
+      "files_changed": 218
+    },
+    {
       "version": "1.0.31",
       "date": "2026-12-17",
       "title": "Salas de retos con humo de portal",
