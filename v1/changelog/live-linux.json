@@ -3,6 +3,27 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.33",
+      "date": "2026-12-18",
+      "title": "Objetos del mapa en alta definición",
+      "entries": [
+        {
+          "category": "interfaz",
+          "text": "Objetos del mapa en HD: rocas, volcanes, cristales y escenas grandes se dibujan a la resolución de la pantalla en vez de estirarse."
+        },
+        {
+          "category": "interfaz",
+          "text": "Filtro «Suave» más nítido para todo el mundo."
+        },
+        {
+          "category": "correccion",
+          "text": "Escenas compuestas (cristales de hielo y otras) rehechas desde el arte original: ya no se ven borrosas."
+        }
+      ],
+      "download_bytes": 87163659,
+      "files_changed": 280
+    },
+    {
       "version": "1.0.32",
       "date": "2026-12-17",
       "title": "Agua de muelles y barcos, meditaciones sin círculos",
