@@ -3,6 +3,47 @@
   "channel": "live",
   "releases": [
     {
+      "version": "1.0.36",
+      "date": "2026-12-19",
+      "title": "Entradas y salidas de las mazmorras",
+      "entries": [
+        {
+          "category": "nuevo",
+          "text": "Las entradas y salidas de las mazmorras ahora se caminan. Bajás la escalera a pie, tu personaje se achica con la profundidad y desaparece bajo el arco. Del otro lado salís caminando desde el primer escalón."
+        },
+        {
+          "category": "nuevo",
+          "text": "Todos lo ven igual. Quienes quedan afuera te ven entrar y quienes están adentro te ven llegar."
+        },
+        {
+          "category": "nuevo",
+          "text": "Cada cruce sortea una de diez variantes, como los golpes."
+        },
+        {
+          "category": "contenido",
+          "text": "Adaptamos los 133 accesos del juego: entradas desde la superficie, salidas, pasadizos, canales y arcos internos."
+        },
+        {
+          "category": "interfaz",
+          "text": "En la escalera podés frenar, retroceder y hacer clic sobre los personajes. El nombre, el texto, las barras y los objetos del suelo se achican junto con el personaje."
+        },
+        {
+          "category": "correccion",
+          "text": "El cambio de mapa al cruzar una puerta ya no muestra destellos ni reproduce el sonido de teletransporte."
+        },
+        {
+          "category": "correccion",
+          "text": "Los personajes ya no se dibujan por encima del arco del portón."
+        },
+        {
+          "category": "correccion",
+          "text": "Al acercar la cámara frente a una entrada se sigue viendo lo que hay abajo."
+        }
+      ],
+      "download_bytes": 55641203,
+      "files_changed": 135
+    },
+    {
       "version": "1.0.35",
       "date": "2026-12-19",
       "title": "Las ciudades y los dos umbrales",
