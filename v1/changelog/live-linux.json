@@ -3,6 +3,47 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.35",
+      "date": "2026-12-19",
+      "title": "Las ciudades y los dos umbrales",
+      "entries": [
+        {
+          "category": "nuevo",
+          "text": "En el bosque de Ullathorpe se abre el Laberinto de los Astros. Seguí las marcas de los puentes flotantes para alcanzar el astrolabio. Nivel recomendado de 22 a 30."
+        },
+        {
+          "category": "nuevo",
+          "text": "La costa de Nix guarda el Santuario de las Mareas. Elegí uno de los dos caminos de coral para llegar a la nave de la Perla. Nivel recomendado de 30 a 34."
+        },
+        {
+          "category": "nuevo",
+          "text": "En ambos viajes, buscá el arco del roble para volver."
+        },
+        {
+          "category": "contenido",
+          "text": "Ullathorpe, Nix y Banderbill estrenan murallas, puestos de mercado y talleres. Los comerciantes tienen nuevos rostros y vestimenta según su oficio."
+        },
+        {
+          "category": "contenido",
+          "text": "Renovamos caminos, plazas, suelos de bosque y accesos a las mazmorras. Los interiores que ya conocías conservan sus recorridos."
+        },
+        {
+          "category": "interfaz",
+          "text": "Actualizamos las cartas de las ciudades, los dos nuevos recorridos y la ubicación de los comerciantes en el mapa grande."
+        },
+        {
+          "category": "correccion",
+          "text": "Corregimos pasos bloqueados y destinos de teletransporte. Si el punto elegido está ocupado por el terreno, el traslado de administración busca una posición cercana con salida."
+        },
+        {
+          "category": "rendimiento",
+          "text": "Linux y Windows comparten las imágenes idénticas del mapa y guardan los datos del mundo comprimidos sin perder detalle."
+        }
+      ],
+      "download_bytes": 603136642,
+      "files_changed": 5737
+    },
+    {
       "version": "1.0.34",
       "date": "2026-12-18",
       "title": "Vuelven las casas de Ruthnar",
