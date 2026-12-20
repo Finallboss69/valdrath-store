@@ -3,6 +3,39 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.37",
+      "date": "2026-12-20",
+      "title": "Continuidad del mundo y rendimiento en Linux",
+      "entries": [
+        {
+          "category": "nuevo",
+          "text": "En las zonas exteriores conectadas podés ver a otros jugadores, criaturas y objetos antes de cruzar el borde. Los golpes, disparos y hechizos individuales compatibles respetan la distancia y las reglas de cada zona."
+        },
+        {
+          "category": "rendimiento",
+          "text": "Al acercarte a una salida, el cliente prepara el terreno vecino. Si la escena de llegada está lista, la cámara sigue el paso sin fundido."
+        },
+        {
+          "category": "rendimiento",
+          "text": "El cliente da prioridad a las texturas cercanas y adelanta la carga de gráficos y sonidos de hechizos."
+        },
+        {
+          "category": "rendimiento",
+          "text": "La vista experimental en 3D se prepara al activarla y libera sus recursos propios cuando volvés al 2D."
+        },
+        {
+          "category": "correccion",
+          "text": "Se conservan los techos y las fachadas de Ullathorpe al cruzar con una cámara amplia."
+        },
+        {
+          "category": "correccion",
+          "text": "Los objetos que se superponen en el borde se actualizan sin duplicarse al cambiar de mapa."
+        }
+      ],
+      "download_bytes": 37933235,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.36",
       "date": "2026-12-19",
       "title": "Entradas y salidas de las mazmorras",
