@@ -3,6 +3,31 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.39",
+      "date": "2026-12-20",
+      "title": "La luz te guía de Speculum a Magma",
+      "entries": [
+        {
+          "category": "nuevo",
+          "text": "Al entrar en Speculum, tu luz te muestra dónde doblar y qué espejo pisar para llegar a La Caldera. Si tomás otro camino, te orienta desde donde estés."
+        },
+        {
+          "category": "nuevo",
+          "text": "Si elegiste otra misión o destino, podés pedir el camino con `/LUZ magma` o `/LUZ mgm`. En el último cruce, seguí el espejo verde."
+        },
+        {
+          "category": "correccion",
+          "text": "En Veril y Speculum recuperás el tamaño normal al salir a piso plano. Las escaleras de la entrada conservan la perspectiva."
+        },
+        {
+          "category": "rendimiento",
+          "text": "Los bordes de bosque dejan de activar el dibujo del agua en tierra seca. La niebla requiere menos lecturas por píxel."
+        }
+      ],
+      "download_bytes": 37840093,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.38",
       "date": "2026-12-20",
       "title": "Ciudades más livianas en Linux",
