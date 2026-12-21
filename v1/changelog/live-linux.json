@@ -3,6 +3,23 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.40",
+      "date": "2026-12-20",
+      "title": "Movimiento continuo al entrar a un dungeon",
+      "entries": [
+        {
+          "category": "correccion",
+          "text": "Si mantenés apretada una dirección al atravesar una escalera o un portal, seguís caminando al llegar. También funciona con las teclas que configuraste y el teclado numérico."
+        },
+        {
+          "category": "correccion",
+          "text": "Si soltás la tecla durante el cruce, el personaje se queda en la llegada. La marcha automática de Bloq Num sigue desactivándose al cruzar un portal."
+        }
+      ],
+      "download_bytes": 37761382,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.39",
       "date": "2026-12-20",
       "title": "La luz te guía de Speculum a Magma",
