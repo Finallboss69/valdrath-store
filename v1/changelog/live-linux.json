@@ -3,6 +3,39 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.38",
+      "date": "2026-12-20",
+      "title": "Ciudades más livianas en Linux",
+      "entries": [
+        {
+          "category": "rendimiento",
+          "text": "Al entrar a una ciudad, el juego prepara primero las casas cercanas y adelanta las calles que vas a recorrer. Las puertas quietas y las luces fijas requieren menos trabajo por cuadro."
+        },
+        {
+          "category": "rendimiento",
+          "text": "El filtro HD y las orillas del agua evitan cálculos en zonas donde el resultado ya está definido."
+        },
+        {
+          "category": "rendimiento",
+          "text": "En gráficas integradas con pantalla estirada, el modo de rendimiento automático reduce la resolución interna y conserva el área visible. Si preferís la nitidez anterior, podés desactivar ese modo en las opciones de video."
+        },
+        {
+          "category": "correccion",
+          "text": "En el editor de edificios de PC, el mapa ocupa toda la ventana y queda visible el panel de construcción. Con F6 volvés a la interfaz habitual."
+        },
+        {
+          "category": "correccion",
+          "text": "El agua se actualiza cuando cambia la posición de la interfaz o termina de cargar un mapa vecino."
+        },
+        {
+          "category": "correccion",
+          "text": "El filtro y las transiciones respetan los límites de la ventana cuando su alto es impar."
+        }
+      ],
+      "download_bytes": 37785230,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.37",
       "date": "2026-12-20",
       "title": "Continuidad del mundo y rendimiento en Linux",
