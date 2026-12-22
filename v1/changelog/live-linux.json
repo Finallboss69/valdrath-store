@@ -3,6 +3,31 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.43",
+      "date": "2026-12-22",
+      "title": "Entradas y salidas de dungeons en 3D para Linux",
+      "entries": [
+        {
+          "category": "contenido",
+          "text": "Los arcos, las laderas y las escaleras de los dungeons ahora tienen relieve en la vista 3D. Podés verlos desde distintos ángulos en Veril, el Polo Norte y las Tierras del Infierno."
+        },
+        {
+          "category": "contenido",
+          "text": "En Speculum, un arco iluminado y marcas en el piso señalan los caminos de regreso."
+        },
+        {
+          "category": "correccion",
+          "text": "Unimos las partes de las entradas que se veían flotando al girar la cámara y corregimos cómo se dibuja el piso entre las escaleras de Marabel."
+        },
+        {
+          "category": "correccion",
+          "text": "La cámara de tercera persona tiene en cuenta la altura de la roca junto a los accesos."
+        }
+      ],
+      "download_bytes": 39535609,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.42",
       "date": "2026-12-22",
       "title": "Ciudades, cavernas y agua en 3D para Linux",
