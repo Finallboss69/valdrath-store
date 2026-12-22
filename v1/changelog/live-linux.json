@@ -3,6 +3,35 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.41",
+      "date": "2026-12-21",
+      "title": "Nuevas entradas de dungeon y escaleras en Linux",
+      "entries": [
+        {
+          "category": "contenido",
+          "text": "Redibujamos las entradas y salidas. En Veril, las catacumbas y las grutas, el personaje cambia de tamaño y de luz a medida que sube o baja los escalones. El equipo y el botín acompañan la perspectiva."
+        },
+        {
+          "category": "contenido",
+          "text": "Ajustamos el movimiento del agua turquesa en las cavernas y los cruces entre la playa y la gruta."
+        },
+        {
+          "category": "contenido",
+          "text": "Retiramos dos mapas de prueba. Si habías salido del juego ahí, al volver aparecés en la superficie."
+        },
+        {
+          "category": "nuevo",
+          "text": "Podés interactuar con comerciantes, banqueros y sacerdotes cercanos aunque estén del otro lado de un límite de mapa."
+        },
+        {
+          "category": "nuevo",
+          "text": "Las prendas personalizadas conservan el diseño en el suelo. Al hacer clic podés consultar quién las hizo y cuántos ejemplares hay."
+        }
+      ],
+      "download_bytes": 228771784,
+      "files_changed": 1108
+    },
+    {
       "version": "1.0.40",
       "date": "2026-12-20",
       "title": "Movimiento continuo al entrar a un dungeon",
