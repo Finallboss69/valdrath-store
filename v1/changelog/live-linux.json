@@ -3,6 +3,39 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.42",
+      "date": "2026-12-22",
+      "title": "Ciudades, cavernas y agua en 3D para Linux",
+      "entries": [
+        {
+          "category": "contenido",
+          "text": "Las murallas de Ullathorpe, Banderbill y Nix tienen torres, arcos y almenas que también podés ver desde el mapa vecino."
+        },
+        {
+          "category": "contenido",
+          "text": "Los puestos de la feria, los faroles y los adornos mantienen su orientación cuando girás la cámara. Las luces iluminan el piso y las fachadas cercanas."
+        },
+        {
+          "category": "contenido",
+          "text": "Las puertas dobles del templo se abren desde ambos costados y el arco queda en su lugar."
+        },
+        {
+          "category": "contenido",
+          "text": "Mejoramos el relieve en cavernas, minas y catacumbas, el movimiento del agua, la bruma y los colores de la escena."
+        },
+        {
+          "category": "rendimiento",
+          "text": "El cliente prepara el terreno en segundo plano al cambiar de mapa. Si volvés enseguida a 3D con F7, reutiliza el terreno mientras el mapa siga igual."
+        },
+        {
+          "category": "correccion",
+          "text": "Las prendas personalizadas conservan su diseño cuando las tirás o las levantás del suelo."
+        }
+      ],
+      "download_bytes": 39405501,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.41",
       "date": "2026-12-21",
       "title": "Nuevas entradas de dungeon y escaleras en Linux",
