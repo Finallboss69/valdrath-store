@@ -3,6 +3,51 @@
   "channel": "live",
   "releases": [
     {
+      "version": "1.0.43",
+      "date": "2026-12-22",
+      "title": "Ciudades, dungeons y movimiento entre mapas en Windows",
+      "entries": [
+        {
+          "category": "contenido",
+          "text": "Con F7 podés recorrer en 3D las nuevas entradas y salidas de los dungeons. Los arcos, las laderas y las escaleras tienen relieve en Veril, el Polo Norte y las Tierras del Infierno."
+        },
+        {
+          "category": "contenido",
+          "text": "Las murallas y casas se ven desde los mapas vecinos. Los puestos, faroles y adornos mantienen su orientación al girar la cámara. La luz alcanza el piso y las fachadas."
+        },
+        {
+          "category": "contenido",
+          "text": "Mejoramos el relieve, el agua, la bruma y los colores en minas, cavernas y catacumbas. En Speculum hay marcas para volver y podés usar `/LUZ magma` para buscar el camino a La Caldera."
+        },
+        {
+          "category": "contenido",
+          "text": "En zonas conectadas podés ver jugadores, criaturas y objetos antes de cruzar de mapa e interactuar con comerciantes, banqueros y sacerdotes cercanos."
+        },
+        {
+          "category": "rendimiento",
+          "text": "El cliente adelanta la carga del terreno vecino y da prioridad a los gráficos cercanos. Al volver a 3D con F7, reutiliza el terreno mientras el mapa siga igual."
+        },
+        {
+          "category": "rendimiento",
+          "text": "Optimizamos las luces y puertas de las ciudades, las orillas del agua y el filtro HD."
+        },
+        {
+          "category": "correccion",
+          "text": "Si mantenés apretada una dirección al cruzar una escalera o un portal, seguís caminando al llegar."
+        },
+        {
+          "category": "correccion",
+          "text": "Corregimos las partes que flotaban sobre las entradas y la posición de la cámara junto a las rocas. Las puertas dobles del templo se abren desde ambos lados."
+        },
+        {
+          "category": "correccion",
+          "text": "Las prendas de sastrería conservan el diseño al tirarlas y recogerlas."
+        }
+      ],
+      "download_bytes": 227590281,
+      "files_changed": 1108
+    },
+    {
       "version": "1.0.36",
       "date": "2026-12-19",
       "title": "Entradas y salidas de las mazmorras",
