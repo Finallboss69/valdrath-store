@@ -3,6 +3,39 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.44",
+      "date": "2026-12-22",
+      "title": "Vegetación, entradas y navegación en 3D",
+      "entries": [
+        {
+          "category": "correccion",
+          "text": "En Arenales del Templo, los pastos quedan de pie y la entrada conserva mejor la forma del arco y las palmeras."
+        },
+        {
+          "category": "correccion",
+          "text": "Las ramas de los árboles de Tierra Muerta ya no forman bloques al girar la cámara."
+        },
+        {
+          "category": "correccion",
+          "text": "El agua queda detrás de la barca. Si estás invisible, seguís viendo tu barca translúcida."
+        },
+        {
+          "category": "correccion",
+          "text": "Al entrar en una casa, el borde superior de las paredes deja de parpadear y la cámara evita la viga sobre la puerta."
+        },
+        {
+          "category": "rendimiento",
+          "text": "En 3D se evita dibujar dos veces los efectos de fauna y partículas. El agua y la lava se dibujan solo cerca de las zonas que ocupan."
+        },
+        {
+          "category": "rendimiento",
+          "text": "En el navegador se reparte en más cuadros la preparación de las calles cercanas una vez lista la zona de llegada."
+        }
+      ],
+      "download_bytes": 39471196,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.43",
       "date": "2026-12-22",
       "title": "Entradas y salidas de dungeons en 3D para Linux",
