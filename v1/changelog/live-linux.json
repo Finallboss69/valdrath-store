@@ -3,6 +3,51 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.45",
+      "date": "2026-12-23",
+      "title": "Torneos, facciones, subastas y una luz que conoce el camino",
+      "entries": [
+        {
+          "category": "contenido",
+          "text": "Torneos de 1 contra 1 a 4 contra 4, solo, en equipo o con tu clan. Te anotás en Arena › Torneos (F5) y seguís la llave en vivo."
+        },
+        {
+          "category": "contenido",
+          "text": "Reclutadores de facción en la plaza de Banderbill y en las Ruinas de Áramar."
+        },
+        {
+          "category": "contenido",
+          "text": "Subastas desde el nivel 25, al lado de cualquier banquero, con /SUBASTAR."
+        },
+        {
+          "category": "contenido",
+          "text": "Tu luz marca el camino real: rodea paredes y agua, y te avisa si hace falta un barco o más nivel."
+        },
+        {
+          "category": "contenido",
+          "text": "En 3D, las entradas de los dungeons tienen profundidad."
+        },
+        {
+          "category": "correccion",
+          "text": "Corregimos las misiones que no se podían terminar. Podés retomar una que abandonaste."
+        },
+        {
+          "category": "correccion",
+          "text": "Las criaturas ya no quedan trabadas detrás de paredes y árboles, y todas reaparecen."
+        },
+        {
+          "category": "correccion",
+          "text": "Si se corta internet o se reinicia el servidor, el juego vuelve a entrar solo con tu personaje."
+        },
+        {
+          "category": "correccion",
+          "text": "En el comercio entre jugadores, si a uno no le entra lo que recibe, el trato se cancela para los dos y dice por qué."
+        }
+      ],
+      "download_bytes": 44493124,
+      "files_changed": 53
+    },
+    {
       "version": "1.0.44",
       "date": "2026-12-22",
       "title": "Vegetación, entradas y navegación en 3D",
