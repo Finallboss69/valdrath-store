@@ -3,45 +3,70 @@
   "channel": "live",
   "releases": [
     {
-      "version": "1.0.43",
-      "date": "2026-12-22",
-      "title": "Ciudades, dungeons y movimiento entre mapas en Windows",
+      "version": "1.0.45",
+      "date": "2026-12-23",
+      "title": "Torneos, facciones, subastas y una luz que conoce el camino",
       "entries": [
         {
           "category": "contenido",
-          "text": "Con F7 podés recorrer en 3D las nuevas entradas y salidas de los dungeons. Los arcos, las laderas y las escaleras tienen relieve en Veril, el Polo Norte y las Tierras del Infierno."
+          "text": "Torneos de 1 contra 1 a 4 contra 4, solo, en equipo o con tu clan. Te anotás en Arena › Torneos (F5) y seguís la llave en vivo."
         },
         {
           "category": "contenido",
-          "text": "Las murallas y casas se ven desde los mapas vecinos. Los puestos, faroles y adornos mantienen su orientación al girar la cámara. La luz alcanza el piso y las fachadas."
+          "text": "Reclutadores de facción en la plaza de Banderbill y en las Ruinas de Áramar."
         },
         {
           "category": "contenido",
-          "text": "Mejoramos el relieve, el agua, la bruma y los colores en minas, cavernas y catacumbas. En Speculum hay marcas para volver y podés usar `/LUZ magma` para buscar el camino a La Caldera."
+          "text": "Subastas desde el nivel 25, al lado de cualquier banquero, con /SUBASTAR."
         },
         {
           "category": "contenido",
-          "text": "En zonas conectadas podés ver jugadores, criaturas y objetos antes de cruzar de mapa e interactuar con comerciantes, banqueros y sacerdotes cercanos."
+          "text": "Tu luz marca el camino real: rodea paredes y agua, y te avisa si hace falta un barco o más nivel."
         },
         {
-          "category": "rendimiento",
-          "text": "El cliente adelanta la carga del terreno vecino y da prioridad a los gráficos cercanos. Al volver a 3D con F7, reutiliza el terreno mientras el mapa siga igual."
-        },
-        {
-          "category": "rendimiento",
-          "text": "Optimizamos las luces y puertas de las ciudades, las orillas del agua y el filtro HD."
+          "category": "contenido",
+          "text": "En 3D, las entradas de los dungeons tienen profundidad."
         },
         {
           "category": "correccion",
-          "text": "Si mantenés apretada una dirección al cruzar una escalera o un portal, seguís caminando al llegar."
+          "text": "Corregimos las misiones que no se podían terminar. Podés retomar una que abandonaste."
         },
         {
           "category": "correccion",
-          "text": "Corregimos las partes que flotaban sobre las entradas y la posición de la cámara junto a las rocas. Las puertas dobles del templo se abren desde ambos lados."
+          "text": "Las criaturas ya no quedan trabadas detrás de paredes y árboles, y todas reaparecen."
         },
         {
           "category": "correccion",
-          "text": "Las prendas de sastrería conservan el diseño al tirarlas y recogerlas."
+          "text": "Si se corta internet o se reinicia el servidor, el juego vuelve a entrar solo con tu personaje."
+        },
+        {
+          "category": "correccion",
+          "text": "En el comercio entre jugadores, si a uno no le entra lo que recibe, el trato se cancela para los dos y dice por qué."
+        }
+      ],
+      "download_bytes": 41877396,
+      "files_changed": 53
+    },
+    {
+      "version": "1.0.43",
+      "date": "2026-12-22",
+      "title": "Entradas y salidas de dungeons en 3D para Linux",
+      "entries": [
+        {
+          "category": "contenido",
+          "text": "Los arcos, las laderas y las escaleras de los dungeons ahora tienen relieve en la vista 3D. Podés verlos desde distintos ángulos en Veril, el Polo Norte y las Tierras del Infierno."
+        },
+        {
+          "category": "contenido",
+          "text": "En Speculum, un arco iluminado y marcas en el piso señalan los caminos de regreso."
+        },
+        {
+          "category": "correccion",
+          "text": "Unimos las partes de las entradas que se veían flotando al girar la cámara y corregimos cómo se dibuja el piso entre las escaleras de Marabel."
+        },
+        {
+          "category": "correccion",
+          "text": "La cámara de tercera persona tiene en cuenta la altura de la roca junto a los accesos."
         }
       ],
       "download_bytes": 227590281,
