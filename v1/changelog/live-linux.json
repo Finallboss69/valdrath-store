@@ -3,6 +3,47 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.48",
+      "date": "2026-12-25",
+      "title": "Los animales, iguales para todos, y caricias de verdad",
+      "entries": [
+        {
+          "category": "contenido",
+          "text": "**Los animales son los mismos para todos.** Los perros, las palomas, los ciervos, los peces y las bandadas hacen lo mismo en la pantalla de cada jugador. Si espantás a las palomas, los que están cerca las ven volar."
+        },
+        {
+          "category": "contenido",
+          "text": "**Acariciar y dar de comer se ven.** Tu personaje camina hasta el perro, se agacha y lo acaricia, y los demás lo ven. La comida la dejás en el piso, al lado del animal."
+        },
+        {
+          "category": "contenido",
+          "text": "**Los carteles tienen su lugar en la PC**, abajo de Lanzar: «Misión cumplida» y los avisos aparecen ahí, sin tapar el mundo. Con clic derecho se cierran."
+        },
+        {
+          "category": "contenido",
+          "text": "**La gente de la entrada tiene mucho más para decir.** Son más de dos mil frases: Elyra comenta el nombre que escribís, el Soberano Ixtab la raza y la clase que elegís, Durgan tus profesiones y Selene lo que cambiás en el espejo. Tus personajes cuentan dónde quedaron y cómo están."
+        },
+        {
+          "category": "contenido",
+          "text": "En el navegador de una computadora, el juego corre con un motor más rápido."
+        },
+        {
+          "category": "correccion",
+          "text": "La chapa con tu nivel temblaba de un lado al otro."
+        },
+        {
+          "category": "correccion",
+          "text": "Durgan decía «Minero» cuando elegías Herrero, Carpintero o Sastre."
+        },
+        {
+          "category": "correccion",
+          "text": "Si el animal se fue justo cuando le dabas de comer, no perdés la comida."
+        }
+      ],
+      "download_bytes": 41053321,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.47",
       "date": "2026-12-25",
       "title": "Windows, Linux y navegador al día, más fluido y con el teléfono pulido",
