@@ -3,6 +3,175 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.47",
+      "date": "2026-12-25",
+      "title": "Windows, Linux y navegador al día, más fluido y con el teléfono pulido",
+      "entries": [
+        {
+          "category": "contenido",
+          "text": "**Está en Windows, Linux y el navegador.** En Windows y en el navegador llega junto con todo lo de la 1.0.46: profesiones, adornos, el ambiente de los mapas y casi la mitad de memoria."
+        },
+        {
+          "category": "contenido",
+          "text": "**Modo para PC viejas.** Si la placa de video no anda con DirectX 12 ni con Vulkan, el juego se abre con OpenGL 3.3, sin los dibujos en HD."
+        },
+        {
+          "category": "contenido",
+          "text": "**Corre mejor en Linux.** El juego se arma con una optimización más: en las ciudades, en el campo y con mucha gente rinde entre un 8 y un 15 % más, con la misma imagen."
+        },
+        {
+          "category": "contenido",
+          "text": "El filtro de imagen HD al máximo le pide menos a la placa de video."
+        },
+        {
+          "category": "contenido",
+          "text": "**«Retar» ya viene con el rival puesto**, desde su ficha, desde «En línea», desde el buscador y con clic derecho."
+        },
+        {
+          "category": "contenido",
+          "text": "**Los susurros quedan escritos en la consola**, los que te mandan y los que mandás, y en «Privado» del chat. Antes se veían unos segundos sobre la cabeza y se perdían."
+        },
+        {
+          "category": "contenido",
+          "text": "**Lo que estás mirando se actualiza solo.** «En línea», «Mi clan», «Streamers», «Eventos», «Desafío», «Castillos», el entrenador y el taller cambian en el momento. Antes había que cerrar y volver a abrir."
+        },
+        {
+          "category": "correccion",
+          "text": "**Windows con DirectX 12:** el juego se cerraba al pasar a pantalla completa o cambiar el tamaño de la ventana, y los hechizos y las meditaciones podían tardar más de un minuto en aparecer."
+        },
+        {
+          "category": "correccion",
+          "text": "**El golpe que acierta vuelve a verse** si estás invisible, y tu flecha también sale. Los demás siguen sin enterarse."
+        },
+        {
+          "category": "correccion",
+          "text": "**Las puertas ya no te devuelven.** Al entrar a un dungeon con la flecha apretada volvías a salir por la misma puerta. Ahora te quedás adentro hasta que la sueltes."
+        },
+        {
+          "category": "correccion",
+          "text": "`/ENTRENAR` abre la ventana del entrenador: contestaba «Comando desconocido»."
+        },
+        {
+          "category": "correccion",
+          "text": "El entrenador muestra cuántas criaturas tiene afuera a medida que las sacás, y podés seguir entrenando después de hacer clic en una."
+        },
+        {
+          "category": "correccion",
+          "text": "En las ciudades grandes, con el filtro HD, el juego releía dibujos del disco todo el tiempo aunque estuvieras quieto. Ya no."
+        },
+        {
+          "category": "correccion",
+          "text": "Cada sonido arranca a su velocidad: en muchas placas el primer instante salía acelerado."
+        },
+        {
+          "category": "correccion",
+          "text": "Si se desenchufa el parlante o el auricular, el sonido vuelve solo."
+        },
+        {
+          "category": "correccion",
+          "text": "En el chat de voz ya no se pierde la primera sílaba después de una pausa, y el micrófono se abre sólo si hay con quién hablar."
+        },
+        {
+          "category": "correccion",
+          "text": "La ropa hecha a medida se guarda al montar, embarcar o mimetizarse, y vuelve al bajarte. Antes los demás te veían de pie, sin el caballo."
+        },
+        {
+          "category": "correccion",
+          "text": "La cabeza queda en su lugar con las armaduras Legendaria, Escarlata y de la Ciénaga."
+        },
+        {
+          "category": "correccion",
+          "text": "Si el servidor no te deja entrar porque está en mantenimiento, la lista de personajes sigue respondiendo."
+        },
+        {
+          "category": "correccion",
+          "text": "Los íconos de la bolsa y de las pociones no quedan en blanco al revivir ni al cambiar de mapa, y al entrar aparecen antes."
+        },
+        {
+          "category": "correccion",
+          "text": "Las Tijeras de Sastre ya tienen su dibujo en la bolsa: el lugar aparecía vacío."
+        },
+        {
+          "category": "correccion",
+          "text": "«Más», en la ficha de otro jugador, no abría nada."
+        },
+        {
+          "category": "correccion",
+          "text": "El menú del clic derecho sigue a la persona aunque camine. Antes «Invitar» o «Ver ficha» podían caer en quien pasaba por ahí."
+        },
+        {
+          "category": "correccion",
+          "text": "Esc cierra primero el menú o la lista que tengas abierta, y recién después la ventana."
+        },
+        {
+          "category": "correccion",
+          "text": "La Armadura Invernal abriga. Si te mata el frío, el juego te dice qué ropa ponerte."
+        },
+        {
+          "category": "correccion",
+          "text": "La pestaña «Streamers» del Códice abría «Grupo y clan»."
+        },
+        {
+          "category": "correccion",
+          "text": "**En el teléfono, deslizar una lista con el dedo ya no elige la fila de donde empezaste.**"
+        },
+        {
+          "category": "correccion",
+          "text": "En el teléfono, la cantidad que escribís reemplaza al número que venía puesto: 20 sobre un 1 daba 120."
+        },
+        {
+          "category": "correccion",
+          "text": "En el teléfono, la ✕ del chat y las frases rápidas responden al primer toque con el teclado abierto."
+        },
+        {
+          "category": "correccion",
+          "text": "En el teléfono, la ficha de un objeto ya no se abre sola al entrar a una tienda, y «Susurrar» abre el chat con el nombre puesto."
+        },
+        {
+          "category": "correccion",
+          "text": "En el teléfono, lo que el juego te contesta se ve aunque tengas una ventana abierta."
+        },
+        {
+          "category": "correccion",
+          "text": "En el teléfono se lee bien el cartel de cuando estás muerto."
+        },
+        {
+          "category": "correccion",
+          "text": "Tu luz ya no cuenta las manzanas como pociones ni avisa que tenés poca vida cuando ya te curaste."
+        },
+        {
+          "category": "correccion",
+          "text": "Si la cuenta no se pudo crear, la pantalla vuelve con lo que habías escrito."
+        },
+        {
+          "category": "correccion",
+          "text": "Los clanes, la arena y los retos dicen «Pidiendo…» hasta que llega la respuesta. Antes decían que no había nada."
+        },
+        {
+          "category": "correccion",
+          "text": "«Ver clan», en el buscador, abre ese clan, y la lista de clanes marca el que elegiste."
+        },
+        {
+          "category": "correccion",
+          "text": "Desde el perfil de arena de otra persona, «Mi perfil» vuelve al tuyo."
+        },
+        {
+          "category": "correccion",
+          "text": "Un doble clic en «Ingresar» o en «Borrar» ya no cuenta como dos intentos."
+        },
+        {
+          "category": "correccion",
+          "text": "En el navegador, si internet se corta a mitad de una bajada, el dibujo se vuelve a pedir."
+        },
+        {
+          "category": "correccion",
+          "text": "El perfil de arena de alguien que nunca retó, o de un nombre mal escrito, lo dice en vez de mostrar todo en cero."
+        }
+      ],
+      "download_bytes": 41144241,
+      "files_changed": 3
+    },
+    {
       "version": "1.0.46",
       "date": "2026-12-25",
       "title": "Profesiones, adornos y mapas con ambiente propio",
