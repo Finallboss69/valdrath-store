@@ -3,6 +3,347 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.46",
+      "date": "2026-12-25",
+      "title": "Profesiones, adornos y mapas con ambiente propio",
+      "entries": [
+        {
+          "category": "contenido",
+          "text": "**Profesiones.** Al crear el personaje elegís una de extracción (minero, talador o pescador) y una de creación (herrero, carpintero o sastre). Tu clase trabaja con las dos como lo hacían los trabajadores, así que ya no hace falta otro personaje para juntar y fabricar."
+        },
+        {
+          "category": "contenido",
+          "text": "Si tenías un trabajador, la próxima vez que entres elegís su clase nueva. Conserva el nivel, los skills, los objetos y el oro."
+        },
+        {
+          "category": "contenido",
+          "text": "**Adornos.** Flores, moños, tiaras, anteojos, aros, collares, pulseras, guantes, alitas y hasta un compañero en el hombro. Van en doce lugares del cuerpo y se ven encima de cualquier ropa. Se abren con /ADORNOS o desde tu ficha en el Códice."
+        },
+        {
+          "category": "contenido",
+          "text": "**Elegís viéndolo puesto.** Al crear el personaje, en la sastrería y en la forja ves cada pieza sobre tu personaje antes de elegirla, con muchos más peinados, cortes, estampados y colores."
+        },
+        {
+          "category": "contenido",
+          "text": "**Entrada nueva.** El juego abre en el portón de Ullathorpe con el mundo de verdad detrás, y cada personaje te espera en el lugar donde lo dejaste."
+        },
+        {
+          "category": "contenido",
+          "text": "Los mapas tienen ambiente propio: claros de sol, sombra de nubes y bruma según la zona, y los faroles y los fuegos alumbran."
+        },
+        {
+          "category": "contenido",
+          "text": "Hay animales nuevos en todo el mundo. Comen, duermen, juegan y se escapan cuando te acercás. Ya no se los puede pisar: se corren cuando pasás."
+        },
+        {
+          "category": "contenido",
+          "text": "**Los perros de las ciudades se dejan mimar.** Con un clic los acariciás; con clic derecho les das de lo que lleves para comer, o se lo tirás encima. Vienen, comen, dan la pata y te siguen un rato. En el teléfono, dejá el dedo apretado sobre el perro."
+        },
+        {
+          "category": "contenido",
+          "text": "Los comerciantes, los guardias y la gente de las misiones estrenan cara y ropa, cada uno según su oficio. El público del coliseo también."
+        },
+        {
+          "category": "contenido",
+          "text": "Rehicimos 87 dibujos que se veían borrosos: árboles nevados, rocas, cuevas, faroles, estandartes y la fuente de las plazas."
+        },
+        {
+          "category": "contenido",
+          "text": "En los duelos y torneos podés mirar la pantalla del jugador: su mouse, sus ventanas y su barra completa, en vivo y en la repetición."
+        },
+        {
+          "category": "contenido",
+          "text": "El organizador de un torneo puede pausar un duelo, seguirlo y prohibir tipos de equipo, como escudos o cascos."
+        },
+        {
+          "category": "contenido",
+          "text": "Esc abre el Códice, y todas las teclas se pueden cambiar en Ajustes › Teclas, también con Ctrl, Alt o Shift."
+        },
+        {
+          "category": "contenido",
+          "text": "Quince pergaminos que no se conseguían ya están a la venta: los tienen Maese Calixto en Ullathorpe, la Archimaga Selene en Banderbill y la Vidente Asta en Nix."
+        },
+        {
+          "category": "contenido",
+          "text": "La Gruta del Naufragio y el Confín Helado tienen sus criaturas."
+        },
+        {
+          "category": "contenido",
+          "text": "Knut el Trampero, en Nix, vende ropa invernal. Comprala antes de zarpar al Polo: en la nieve, sin abrigo, el frío mata."
+        },
+        {
+          "category": "contenido",
+          "text": "Los enanos y los gnomos ya se pueden poner las armaduras que se ganan en las misiones."
+        },
+        {
+          "category": "contenido",
+          "text": "Tu luz también inmoviliza en los campos que rodean las ciudades y a lo que te ataca desde el borde del mapa. Ya no gasta maná en criaturas que están detrás de una pared."
+        },
+        {
+          "category": "contenido",
+          "text": "En los torneos entrás a cada partida con la vida, el maná y la energía llenos."
+        },
+        {
+          "category": "contenido",
+          "text": "Al entrar al juego hay una pantalla de carga hasta que el mapa está dibujado."
+        },
+        {
+          "category": "contenido",
+          "text": "Al morir, el cartel se corre solo cuando empezás a caminar y dice en qué mapa estás, cómo revivir y cuánto tarda /HOGAR."
+        },
+        {
+          "category": "contenido",
+          "text": "Doble clic en un arma, una armadura, un casco o un escudo se lo pone. La barca tampoco hace falta equiparla antes: usala al lado del agua y salís."
+        },
+        {
+          "category": "contenido",
+          "text": "Al ascender en tu facción ves el rango que te quedó y lo que costó. La página de Facción muestra el oro que pide cada ascenso."
+        },
+        {
+          "category": "contenido",
+          "text": "Canjear runas, inscribir al clan en un asedio, comprar un boleto y abandonar la facción preguntan antes."
+        },
+        {
+          "category": "contenido",
+          "text": "Al repartir los primeros puntos, el juego te dice cuánta Magia pide el hechizo con el que nacés."
+        },
+        {
+          "category": "correccion",
+          "text": "Caminar es parejo en cualquier PC. Con pocos cuadros por segundo tu personaje iba más lento, y a los demás se los veía frenar en cada baldosa."
+        },
+        {
+          "category": "correccion",
+          "text": "El juego corre mucho más fluido, sobre todo en las ciudades, con mucha gente y al cambiar de mapa. Le pide menos a la placa de video y usa casi la mitad de memoria."
+        },
+        {
+          "category": "correccion",
+          "text": "El servidor contesta antes lo que hacés."
+        },
+        {
+          "category": "correccion",
+          "text": "Si el sonido de la computadora se cuelga, el juego lo abre de nuevo solo. Antes quedaba mudo hasta reiniciarlo."
+        },
+        {
+          "category": "correccion",
+          "text": "El juego ya no se cierra al abrir Arena › Historial, la sala de espera de un torneo, la inscripción si no cumplís los requisitos ni la ficha de un vendedor en el buscador."
+        },
+        {
+          "category": "correccion",
+          "text": "Si se corta internet, el juego siempre te avisa y vuelve a entrar solo. Después de algunos anuncios quedaba congelado."
+        },
+        {
+          "category": "correccion",
+          "text": "Con la conexión lenta, tu personaje ya no queda corrido de donde está de verdad."
+        },
+        {
+          "category": "correccion",
+          "text": "Volver a tus personajes ya no te desconecta, y al entrar con otro no queda nada del anterior: ni su chat, ni sus pedidos, ni lo que había escrito."
+        },
+        {
+          "category": "correccion",
+          "text": "Cambiar o recuperar la contraseña también saca del juego a quien esté adentro con tu cuenta."
+        },
+        {
+          "category": "correccion",
+          "text": "Arrastrar un objeto a donde no se puede tirar dice por qué. En las arenas ya no se pierde."
+        },
+        {
+          "category": "correccion",
+          "text": "Los susurros avisan cuando la otra persona está lejos, y llegan a los nombres de dos palabras."
+        },
+        {
+          "category": "correccion",
+          "text": "«Volver al hogar» funciona desde cualquier mapa, y los sacerdotes reviven a los que llegan como espíritu."
+        },
+        {
+          "category": "correccion",
+          "text": "Los reclutadores de facción contestan siempre."
+        },
+        {
+          "category": "correccion",
+          "text": "Los entrenadores de Ullathorpe y Banderbill traen sus criaturas."
+        },
+        {
+          "category": "correccion",
+          "text": "Lo que invocás ya no se vuelve contra vos cuando se va tu rival: vuelve a seguirte."
+        },
+        {
+          "category": "correccion",
+          "text": "Morir envenenado con una poción roja a medio tomar, o subir de nivel estando muerto, ya no te muestra vivo."
+        },
+        {
+          "category": "correccion",
+          "text": "La experiencia que juntás en grupo se cobra cada cinco minutos, no recién al salir."
+        },
+        {
+          "category": "correccion",
+          "text": "En los duelos por equipos, una ronda ya no puede contar dos veces."
+        },
+        {
+          "category": "correccion",
+          "text": "Las llaves abren la puerta que tenés al lado, no la última que tocaste."
+        },
+        {
+          "category": "correccion",
+          "text": "La billetera muestra los movimientos y el oro del banco."
+        },
+        {
+          "category": "correccion",
+          "text": "La tienda cobra justo lo que muestra. En algunos precios cobraba una moneda de más."
+        },
+        {
+          "category": "correccion",
+          "text": "Lo que escribís en una cantidad reemplaza al número que venía puesto: antes se agregaba al lado y podías depositar o vender de más."
+        },
+        {
+          "category": "correccion",
+          "text": "En el comercio entre jugadores ves cuándo ya aceptaste y falta el otro."
+        },
+        {
+          "category": "correccion",
+          "text": "Un nombre largo ya no se encima con el nivel y el oro del panel."
+        },
+        {
+          "category": "correccion",
+          "text": "Al volver a tus personajes, el primer clic cuenta aunque no muevas el mouse."
+        },
+        {
+          "category": "correccion",
+          "text": "La tienda dice por qué no podés usar un objeto: tu clase, tu raza, tu facción o tu nivel."
+        },
+        {
+          "category": "correccion",
+          "text": "Los precios de catorce objetos fabricados eran más altos que lo que costaba hacerlos. Quedaron en su valor."
+        },
+        {
+          "category": "correccion",
+          "text": "La forja ya no muestra armaduras que tu skill todavía no alcanza."
+        },
+        {
+          "category": "correccion",
+          "text": "Si se te corta internet mientras el organizador tiene el duelo en pausa, no lo perdés: se retoma con el marcador que traías."
+        },
+        {
+          "category": "correccion",
+          "text": "Esc cancela un hechizo que estaba esperando el objetivo."
+        },
+        {
+          "category": "correccion",
+          "text": "La barra de vida ya no queda en el valor de antes después de cambiar de mapa."
+        },
+        {
+          "category": "correccion",
+          "text": "Al empezar un duelo se cierran solos el Códice y el mapa, y el marcador ya no tapa la consola."
+        },
+        {
+          "category": "correccion",
+          "text": "El historial de duelos dice en qué arena fue y cuenta bien las rondas, en el juego y en la web. Cada equipo se ve siempre del mismo lado, y «Ver repetición» abre siempre la de ese duelo."
+        },
+        {
+          "category": "correccion",
+          "text": "Tu luz se calla en los duelos y te contesta aunque la tengas oculta."
+        },
+        {
+          "category": "correccion",
+          "text": "Remover parálisis también suelta a las criaturas, y el Espíritu Indomable se ve cuando lo invocás."
+        },
+        {
+          "category": "correccion",
+          "text": "Con el HUD grande, la tienda y el banco ya no tapan tu inventario."
+        },
+        {
+          "category": "correccion",
+          "text": "La ficha del personaje dice bien si el mapa es seguro y si se caen los ítems."
+        },
+        {
+          "category": "correccion",
+          "text": "«Volver» en el Códice te lleva a la página de donde venías, y ninguna página se queda en «Cargando…»."
+        },
+        {
+          "category": "correccion",
+          "text": "Cancelar la salida la cancela de verdad: antes el cartel se cerraba y a los diez segundos salías igual."
+        },
+        {
+          "category": "correccion",
+          "text": "Asignar más puntos de habilidad de los que tenías te sacaba del juego. Ahora no te deja pasarte."
+        },
+        {
+          "category": "correccion",
+          "text": "Guardar los datos del clan ya no borra los textos que no cambiaste."
+        },
+        {
+          "category": "correccion",
+          "text": "En las subastas ves todo tu inventario para elegir qué vender."
+        },
+        {
+          "category": "correccion",
+          "text": "«Ver en el mapa» te lleva al lugar que elegiste."
+        },
+        {
+          "category": "correccion",
+          "text": "Las ventanas ya no dejan ver lo que tienen detrás, y Esc y Enter actúan sólo en la que está adelante."
+        },
+        {
+          "category": "correccion",
+          "text": "Las listas largas se quedan donde estabas cuando elegís algo."
+        },
+        {
+          "category": "correccion",
+          "text": "Las solicitudes del grupo y otras listas que se cortaban se deslizan, y al llegar a la punta sigue la página."
+        },
+        {
+          "category": "correccion",
+          "text": "Tu retrato, tu clase y los avisos van siempre en el género de tu personaje."
+        },
+        {
+          "category": "correccion",
+          "text": "Lo que habla tu clan aparece en la consola del clan y en «Mi clan», y los filtros «Clan» y «Grupo» de la consola funcionan."
+        },
+        {
+          "category": "correccion",
+          "text": "Los duelos «sin cascos ni escudos» también piden sacarse el escudo."
+        },
+        {
+          "category": "correccion",
+          "text": "Las frases rápidas salen por el canal que les pusiste, y «Pedir ayuda a un GM» ya no pierde lo que escribiste."
+        },
+        {
+          "category": "correccion",
+          "text": "El buscador también encuentra las recetas del sastre."
+        },
+        {
+          "category": "correccion",
+          "text": "Tu luz y los consejos explican bien cómo se pelea (el modo combate va primero) y cómo se trabaja."
+        },
+        {
+          "category": "correccion",
+          "text": "Las rocas y las matas tapan a quien está detrás. Antes el personaje se dibujaba encima."
+        },
+        {
+          "category": "correccion",
+          "text": "En los pantanos y los bosques ya no pasa de llover a nevar en dos pasos, y en las playas no hay tormentas de arena. Al cambiar de tierra, el clima de antes se apaga y recién después empieza el otro."
+        },
+        {
+          "category": "correccion",
+          "text": "En Desafío ves quién espera en la sala, quién pelea contra quién y cuántas victorias seguidas lleva."
+        },
+        {
+          "category": "correccion",
+          "text": "Ya no están los hongos celestes que se repetían en todos los mapas."
+        },
+        {
+          "category": "correccion",
+          "text": "Los muelles no muestran más restos del muelle viejo."
+        },
+        {
+          "category": "correccion",
+          "text": "Los nombres de hechizos, objetos y criaturas y los mensajes del juego llevan sus tildes."
+        }
+      ],
+      "download_bytes": 63044476,
+      "files_changed": 199
+    },
+    {
       "version": "1.0.45",
       "date": "2026-12-23",
       "title": "Torneos, facciones, subastas y una luz que conoce el camino",
