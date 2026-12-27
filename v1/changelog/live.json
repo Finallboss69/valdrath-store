@@ -3,6 +3,103 @@
   "channel": "live",
   "releases": [
     {
+      "version": "1.0.50",
+      "date": "2026-12-27",
+      "title": "El Artificiero, la Armería, los jefes, la guarida del clan y nueve historias",
+      "entries": [
+        {
+          "category": "contenido",
+          "text": "**Clase nueva: Artificiero.** Pelea con bombas que fabrica con lo que junta por el mundo. Si acierta, el golpe entra entero; si falla, la bomba queda prendida en el piso y explota sola. Hay de barro, de hierro y del Crisol. Cuidado: también te lastiman a vos."
+        },
+        {
+          "category": "contenido",
+          "text": "**Todos los hechizos con dibujo nuevo.** Se ven igual en una PC vieja, en el navegador y en el teléfono."
+        },
+        {
+          "category": "contenido",
+          "text": "**Paralizar e Inmovilizar se ven mientras duran.** Las vendas o las víboras quedan en el cuerpo y se sueltan con Remover parálisis o cuando se te pasa. Las flechas quedan clavadas."
+        },
+        {
+          "category": "contenido",
+          "text": "**La meditación crece con vos.** Son 47 niveles y en cada uno aparece algo nuevo. Llama es de todos; hay ocho más para comprar con oro, y podés elegir una distinta para cada rango. Reemplazan a las de antes: si habías comprado alguna, te devolvemos lo que valía."
+        },
+        {
+          "category": "contenido",
+          "text": "**Tu Luz puede ser otra cosa:** un búho, tres cuervos, un dragoncito, humo, una medusa o tu propia sombra. Hace lo mismo que siempre y crece con su nivel."
+        },
+        {
+          "category": "contenido",
+          "text": "**Nueve historias, y elegís la tuya.** Al empezar, Ascua te ofrece tres que le van a tu clase, tu oficio y tu raza. Cada una va del nivel 1 al 47 por lugares distintos. Si ya empezaste «La Marea de Abajo», seguís con ella y después podés empezar otra."
+        },
+        {
+          "category": "contenido",
+          "text": "**Encargos del día**, para salir un rato a cazar o a trabajar sin seguir una historia. Hasta seis por día."
+        },
+        {
+          "category": "contenido",
+          "text": "**604 criaturas nuevas.** Cada zona y cada dungeon tiene las suyas, con su nombre. Entrenar en cada lugar rinde lo mismo que antes."
+        },
+        {
+          "category": "contenido",
+          "text": "**Once jefes de dungeon.** Se los despierta con ofrendas que sueltan las criaturas del lugar, entre dos y diez personas, según cuál. El golpe que viene se pinta en el piso: leelo y salí. A media vida la sala cambia, los hechizos les hacen efecto entre varios y, al final, hay que rematarlos juntos tocando cada uno a su tiempo. Si te matan ahí, no se te cae nada."
+        },
+        {
+          "category": "contenido",
+          "text": "**La Armería.** El herrero abre el taller en el yunque y hace espadas, dagas, hachas, mazas, báculos, arcos, laúdes, escudos, cascos y anillos con el dibujo que vos armes. Los materiales los sueltan las criaturas y los jefes; con lo de un jefe, la pieza sale con un punto más. Por 50.000 de oro registrás tu diseño y nadie más lo puede copiar."
+        },
+        {
+          "category": "contenido",
+          "text": "**Clanes con rango: Compañía, Hermandad y Linaje.** Se sube con doce misiones que se hacen en grupo. Entran 12, 20 y 30 personas, según el rango. Desde Hermandad no se pegan entre ustedes, y en Linaje se ven aunque estén invisibles. Quien lidera reparte los permisos, y el estandarte se puede cambiar."
+        },
+        {
+          "category": "contenido",
+          "text": "**El Raigal, la guarida de tu clan.** Un árbol del mundo que por dentro es de ustedes: lo arman pared por pared o piden uno al azar. Tiene bóveda compartida y crece de un claro de 50 casillas de lado a un castillo de 100, con mercader, arena, guardias y cuatro pasos a la puerta de los dungeons."
+        },
+        {
+          "category": "contenido",
+          "text": "**Para fundar un clan** hace falta nivel 25, 90 de Liderazgo, el oro del árbol que elijas (de 250.000 a 1.000.000), 2.000 de leña, 1.000 piedras de cantera y 50 pieles de lobo."
+        },
+        {
+          "category": "contenido",
+          "text": "**La guía del juego.** Veinte capítulos con botones que te llevan a cada cosa. Se abre con `/GUIA`, o preguntándole a Ascua."
+        },
+        {
+          "category": "contenido",
+          "text": "**Sólo las ciudades son zona segura.** El campo de alrededor ya no: te pueden atacar, pero cerca de la ciudad no se te cae nada."
+        },
+        {
+          "category": "contenido",
+          "text": "**Mina de Hierro, al este de Nix, y Mina de Plata, al norte de Banderbill.** Se llega caminando. El oro se pica sólo en Dungeon Veril, y ya no hay minerales sueltos por el campo."
+        },
+        {
+          "category": "contenido",
+          "text": "**Tejos en la Isla de los Loros.** Son los árboles de hoja dorada y se talan con hacha dorada."
+        },
+        {
+          "category": "correccion",
+          "text": "Lo que tenés puesto te lo podés sacar siempre, aunque ya no cumplas lo que pide (la ropa de novato, por ejemplo)."
+        },
+        {
+          "category": "correccion",
+          "text": "Para picar se puede tocar cualquier parte de la piedra. Antes respondía sólo la de abajo."
+        },
+        {
+          "category": "correccion",
+          "text": "El escudo al lado del nombre del mapa se pone rojo donde otro jugador te puede atacar. Antes era siempre verde."
+        },
+        {
+          "category": "correccion",
+          "text": "Al tocar un yunque, una fragua o un cofre, el nombre aparecía con un número de más."
+        },
+        {
+          "category": "correccion",
+          "text": "En el teléfono, al ingresar y al crear la cuenta, la tecla «Siguiente» pasa de un campo al otro."
+        }
+      ],
+      "download_bytes": 448831509,
+      "files_changed": 2403
+    },
+    {
       "version": "1.0.48",
       "date": "2026-12-25",
       "title": "Los animales, iguales para todos, y caricias de verdad",
