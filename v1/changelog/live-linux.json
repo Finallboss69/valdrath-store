@@ -3,6 +3,31 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.54",
+      "date": "2026-12-27",
+      "title": "Criaturas a medida y cruces sin corte",
+      "entries": [
+        {
+          "category": "correccion",
+          "text": "**Las criaturas tienen su tamaño.** Escarabajos, escorpiones, lobos, gárgolas, gigantes y dragones se dibujaban mucho más grandes de lo que les toca, y por eso se veían pixelados. Ahora guardan proporción con tu personaje y se ven nítidos, en las dos vistas."
+        },
+        {
+          "category": "correccion",
+          "text": "**Ya no les corren rayas por el cuerpo cuando están quietas.**"
+        },
+        {
+          "category": "correccion",
+          "text": "**En la vista 3D se cruza de un mapa a otro sin cortes.** La imagen quedaba clavada casi un segundo mientras se armaba el mapa nuevo; ahora seguís viendo por dónde caminás."
+        },
+        {
+          "category": "correccion",
+          "text": "En la vista 3D, del otro lado del borde se ve el piso del mapa vecino. Antes se repetía el del mapa en el que estabas y cambiaba de golpe al cruzar."
+        }
+      ],
+      "download_bytes": 55241400,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.53",
       "date": "2026-12-27",
       "title": "Hechizos a medida",
