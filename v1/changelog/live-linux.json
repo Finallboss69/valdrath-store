@@ -3,6 +3,19 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.52",
+      "date": "2026-12-27",
+      "title": "Hechizos en vivo",
+      "entries": [
+        {
+          "category": "contenido",
+          "text": "**Los hechizos se dibujan en vivo, igual que las meditaciones.** Apocalipsis, Descarga, los hechizos de los dioses, las invocaciones y los demás ya no son cuadros guardados: se ven nítidos, a los mismos cuadros por segundo que el resto del juego y con su luz sobre el piso. También las ataduras de Paralizar e Inmovilizar, la flecha clavada y las bombas del Artificiero. En la vista 3D, lo que va en el piso queda acostado de verdad."
+        }
+      ],
+      "download_bytes": 59235151,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.51",
       "date": "2026-12-27",
       "title": "Meditaciones en vivo, vista 3D y cuenta más segura",
