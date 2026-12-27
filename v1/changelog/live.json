@@ -3,6 +3,31 @@
   "channel": "live",
   "releases": [
     {
+      "version": "1.0.56",
+      "date": "2026-12-27",
+      "title": "Piedra nítida y una Luz sin sombra de sí misma",
+      "entries": [
+        {
+          "category": "correccion",
+          "text": "**Rocas, suelos y dungeons nítidos.** Las paredes de piedra, los pisos y muchas ruinas se veían como manchas borrosas al agrandarse en la pantalla. Ahora conservan la veta, las grietas y los bordes."
+        },
+        {
+          "category": "correccion",
+          "text": "**Los cuerpos de la Luz, al doble de detalle.** Se rehicieron las animaciones de todos: se ven definidos y se mueven más fluidos."
+        },
+        {
+          "category": "correccion",
+          "text": "**Con un cuerpo puesto ya no se ve la luz chica de siempre** encima de la figura, ni en el juego ni en la vista previa. Además vuelven a flotar en su lugar."
+        },
+        {
+          "category": "correccion",
+          "text": "**En la vista 3D se terminó el tironcito** que quedaba al pasar de un mapa a otro."
+        }
+      ],
+      "download_bytes": 93564793,
+      "files_changed": 552
+    },
+    {
       "version": "1.0.50",
       "date": "2026-12-27",
       "title": "El Artificiero, la Armería, los jefes, la guarida del clan y nueve historias",
