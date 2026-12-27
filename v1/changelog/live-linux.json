@@ -3,6 +3,27 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.53",
+      "date": "2026-12-27",
+      "title": "Hechizos a medida",
+      "entries": [
+        {
+          "category": "correccion",
+          "text": "**Los hechizos son un 30 % más chicos**, con su luz y su sombra. Quedan como estaban Paralizar e Inmovilizar, que van ceñidos al cuerpo, y las bombas del Artificiero, porque la explosión muestra hasta dónde pega."
+        },
+        {
+          "category": "correccion",
+          "text": "**Ya no aparece un recuadro alrededor de los hechizos y las meditaciones** en la arena, la nieve y otros pisos claros: la luz se apaga sola, en redondo."
+        },
+        {
+          "category": "correccion",
+          "text": "**Los peces del agua tienen tamaño de pez.** Son menos de la mitad que antes y, en la vista 3D, nadan acostados al ras del agua en lugar de quedar parados en el aire."
+        }
+      ],
+      "download_bytes": 55058760,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.52",
       "date": "2026-12-27",
       "title": "Hechizos en vivo",
