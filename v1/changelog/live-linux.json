@@ -3,6 +3,47 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.51",
+      "date": "2026-12-27",
+      "title": "Meditaciones en vivo, vista 3D y cuenta más segura",
+      "entries": [
+        {
+          "category": "contenido",
+          "text": "**Las meditaciones se dibujan en vivo.** Ya no son cuadros guardados: el fuego, las alas, el árbol o el gigante se mueven a los mismos cuadros por segundo que el resto del juego, nítidos y con su luz sobre el piso y sobre tu personaje. La vista previa del Códice las muestra igual, sobre el pasto."
+        },
+        {
+          "category": "correccion",
+          "text": "En la vista 3D, las fuentes y lo demás que está parado ya no desaparecen al pasar de un mapa a otro."
+        },
+        {
+          "category": "correccion",
+          "text": "En la vista 3D, la luz de los faroles cae redonda sobre las paredes y el piso. Antes quedaba pegada a la casa con el borde de las casillas."
+        },
+        {
+          "category": "correccion",
+          "text": "En la vista 3D ya no aparecen casillas negras en el piso."
+        },
+        {
+          "category": "correccion",
+          "text": "En la vista 3D se fue el círculo que quedaba en el piso debajo del que tenías elegido."
+        },
+        {
+          "category": "correccion",
+          "text": "En el teléfono, el cartel de «Muerto» ya no tapa el del jefe."
+        },
+        {
+          "category": "servidor",
+          "text": "Para cambiar la contraseña o el email desde la web ahora hace falta tu PIN y un código de seis números que te mandamos al email. Para cambiar el PIN, la contraseña y ese código."
+        },
+        {
+          "category": "servidor",
+          "text": "Dentro del juego, cambiar la contraseña o el PIN pide la contraseña actual y además tu PIN o el código de tu app de dos pasos: con uno de los dos alcanza. Activar los dos pasos pide también el PIN."
+        }
+      ],
+      "download_bytes": 49113705,
+      "files_changed": 425
+    },
+    {
       "version": "1.0.50",
       "date": "2026-12-27",
       "title": "El Artificiero, la Armería, los jefes, la guarida del clan y nueve historias",
