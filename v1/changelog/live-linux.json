@@ -3,6 +3,55 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.58",
+      "date": "2026-12-28",
+      "title": "El mundo dibujado de nuevo",
+      "entries": [
+        {
+          "category": "contenido",
+          "text": "**Murallas, casas, suelos, árboles y rocas dibujados de nuevo**, con mucho más detalle, en la vista de siempre y en la 3D."
+        },
+        {
+          "category": "contenido",
+          "text": "**Las bocas de los dungeons forman parte del terreno**: se entra por una grieta en la roca, una cueva o unas ruinas, y ya no por un dibujo apoyado en el piso."
+        },
+        {
+          "category": "contenido",
+          "text": "**Nix tiene muralla nueva**, Banderbill su arena y cada ciudad su propia fuente."
+        },
+        {
+          "category": "nuevo",
+          "text": "**En la vista 3D, murallas, casas, carros, faroles, macetones y muchos objetos más tienen volumen**: se pueden mirar desde cualquier lado."
+        },
+        {
+          "category": "nuevo",
+          "text": "En 3D las criaturas se ven de **ocho lados** en vez de cuatro."
+        },
+        {
+          "category": "nuevo",
+          "text": "En 3D volvieron los humos de los retos rápidos y se fueron los cuadrados y los cortes del suelo."
+        },
+        {
+          "category": "rendimiento",
+          "text": "Pasar de la vista de siempre a la 3D tarda **casi la mitad**."
+        },
+        {
+          "category": "correccion",
+          "text": "**El golpe se ve donde pega**: en la cabeza, la cola o las patas, según dónde se apunte, y no siempre en el centro."
+        },
+        {
+          "category": "correccion",
+          "text": "Lo que un hechizo deja en el piso **se queda ahí**; el resto acompaña a quien lo recibió."
+        },
+        {
+          "category": "correccion",
+          "text": "Los portales y los textos **se apagan de a poco** al alejarse, igual que los personajes."
+        }
+      ],
+      "download_bytes": 1532913314,
+      "files_changed": 12477
+    },
+    {
       "version": "1.0.56",
       "date": "2026-12-27",
       "title": "Piedra nítida y una Luz sin sombra de sí misma",
