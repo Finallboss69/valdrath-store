@@ -3,6 +3,27 @@
   "channel": "live",
   "releases": [
     {
+      "version": "1.0.59",
+      "date": "2026-12-28",
+      "title": "Tu luz, a tu manera",
+      "entries": [
+        {
+          "category": "nuevo",
+          "text": "**Tu luz puede dejar de atacar**: apagás «Atacar criaturas» en su menú, o le escribís «/LUZ no ataques», y no le pega a nada hasta que se lo pidas. Mientras no ataca, tampoco gana experiencia. Queda guardado con el personaje."
+        },
+        {
+          "category": "interfaz",
+          "text": "**El clic derecho sobre la luz es mucho más corto**: atacar, guiarte, inmovilizar y cuatro lugares adonde llevarte."
+        },
+        {
+          "category": "interfaz",
+          "text": "**Todo lo demás está en Personaje › Mi luz**, en tres pestañas: qué hace, pedidos y apariencia."
+        }
+      ],
+      "download_bytes": 54855936,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.58",
       "date": "2026-12-28",
       "title": "El mundo dibujado de nuevo",
