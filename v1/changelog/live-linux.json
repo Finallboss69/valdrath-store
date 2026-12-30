@@ -3,6 +3,111 @@
   "channel": "live-linux",
   "releases": [
     {
+      "version": "1.0.60",
+      "date": "2026-12-30",
+      "title": "Los once jefes y una revisión de punta a punta",
+      "entries": [
+        {
+          "category": "contenido",
+          "text": "**Los once jefes, rehechos**: cada uno con su sala, su piso, sus hechizos y su golpe final."
+        },
+        {
+          "category": "contenido",
+          "text": "**Apocalipsis nuevo**: humo que arde. Dos fogonazos corren por el piso, chocan y levantan una calavera de fuego que ruge y se derrumba."
+        },
+        {
+          "category": "nuevo",
+          "text": "**El juego comprueba que habla con el servidor de verdad** antes de mandar tu cuenta y tu contraseña."
+        },
+        {
+          "category": "nuevo",
+          "text": "Si entran con tu personaje desde otro lado, **un cartel te dice por qué se cortó** y el juego no vuelve a entrar solo."
+        },
+        {
+          "category": "nuevo",
+          "text": "Al retar y al recibir un reto se lee si el duelo se puede mirar."
+        },
+        {
+          "category": "nuevo",
+          "text": "Si falta un mapa o un gráfico, el juego lo dice y ofrece salir, en vez de quedar en negro."
+        },
+        {
+          "category": "balance",
+          "text": "**Kit de Reparación**: repone 2 % por uso, con 5 segundos de espera por estructura, y no se puede usar con atacantes cerca."
+        },
+        {
+          "category": "balance",
+          "text": "Sólo **3 duelos por día contra el mismo rival** suman puntaje."
+        },
+        {
+          "category": "balance",
+          "text": "El que revive en un reto por equipos vuelve a la pelea."
+        },
+        {
+          "category": "balance",
+          "text": "Domar espera lo mismo que los demás oficios, y coser gasta el material al terminar."
+        },
+        {
+          "category": "balance",
+          "text": "Cada clan puede tener hasta dos castillos."
+        },
+        {
+          "category": "interfaz",
+          "text": "**Las runas se recargan sólo con el código QR** y los personajes se compran desde la web."
+        },
+        {
+          "category": "interfaz",
+          "text": "El doble clic ya no paga dos veces en talleres, fianzas, alquileres, ofertas ni subastas."
+        },
+        {
+          "category": "interfaz",
+          "text": "Si cambia el objeto o el precio mientras elegís la cantidad, no comprás otra cosa."
+        },
+        {
+          "category": "interfaz",
+          "text": "Las quemaduras del piso ya no desaparecen al pasar caminando a otro mapa."
+        },
+        {
+          "category": "correccion",
+          "text": "**El Galeón del Pirata** cuida mejor lo que llevás en sus lugares: al sacártelo, lo que no entra cae al piso o va al banco."
+        },
+        {
+          "category": "correccion",
+          "text": "El oro y los premios que no te entran encima van al banco o quedan por entregar."
+        },
+        {
+          "category": "correccion",
+          "text": "Si el que pierde un reto por ítems se desconecta, el ganador recibe todo igual."
+        },
+        {
+          "category": "correccion",
+          "text": "Con 50 skins se pueden seguir poniendo las propias."
+        },
+        {
+          "category": "correccion",
+          "text": "El silencio vale también para la voz."
+        },
+        {
+          "category": "correccion",
+          "text": "**Los hechizos tirados a tu propio personaje entran igual** caminando para cualquier lado."
+        },
+        {
+          "category": "correccion",
+          "text": "Las entradas y salidas de los mapas ya no titilan ni cambian de color."
+        },
+        {
+          "category": "correccion",
+          "text": "El humo, las partículas y los hechizos pasan por encima de todo el piso, sin cortarse en cuadrados."
+        },
+        {
+          "category": "correccion",
+          "text": "La arena de las costas se une al agua y al pasto sin bordes cuadrados."
+        }
+      ],
+      "download_bytes": 113659529,
+      "files_changed": 85
+    },
+    {
       "version": "1.0.59",
       "date": "2026-12-28",
       "title": "Tu luz, a tu manera",
