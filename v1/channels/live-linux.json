@@ -2,8 +2,8 @@
   "product": "valdrath",
   "channel": "live-linux",
   "platform": "linux-x86_64",
-  "latest": "1.0.60",
+  "latest": "1.0.61",
   "min_supported": "",
-  "updated_at": "2026-12-30T13:41:05Z",
-  "serial": 1798638065
+  "updated_at": "2027-01-02T04:00:15Z",
+  "serial": 1798862415
 }
